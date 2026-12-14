@@ -9,6 +9,7 @@ English and Russian LaTeX editions reconstructed from the eight-card public X po
 - `source/ocr.txt`, `source/ocr.swift` — OCR transcript with normalized text boxes and the macOS Vision OCR script.
 - `source/images/` and `source/contact-sheet.jpg` — source cards used for transcription and visual reference.
 - `source/post.json` — public post metadata.
+- `QUALITY_CRITERIA.md` — acceptance criteria for content and visual fidelity to the source cards.
 
 ## Build
 
@@ -34,5 +35,6 @@ The source images and original post remain the property of their respective righ
 - `source/ocr.txt`, `source/ocr.swift` — распознанный текст с координатами блоков и скрипт OCR на базе macOS Vision.
 - `source/images/` и `source/contact-sheet.jpg` — исходные карточки для сверки.
 - `source/post.json` — метаданные публичной публикации.
+- `QUALITY_CRITERIA.md` — критерии приёмки текстового и визуального сходства с исходными карточками.
 
 Для сборки нужны XeLaTeX и шрифт Georgia; команды приведены выше. Права на исходные изображения и публикацию принадлежат соответствующим правообладателям. Их наличие в репозитории не передаёт лицензию на повторное использование.
