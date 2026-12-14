@@ -1,0 +1,12 @@
+.DS_Store
+
+# LaTeX build intermediates
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# Local scratch files
+tmp/

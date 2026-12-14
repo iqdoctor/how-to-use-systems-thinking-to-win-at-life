@@ -1,0 +1,449 @@
+
+### source/images/01.jpg ###
+[0.264,0.875,0.453,0.058] How to Use
+[0.207,0.789,0.577,0.074] Systems Thinking
+[0.224,0.728,0.539,0.065] to Win at Life
+[0.035,0.606,0.121,0.075] M
+[0.164,0.649,0.329,0.019] ost problems in life are not
+[0.164,0.618,0.318,0.020] new problems. They are
+[0.175,0.588,0.305,0.019] old problems that keep
+[0.059,0.558,0.423,0.022] coming back. You fix something, it
+[0.059,0.528,0.420,0.020] goes away for a while, and then it re-
+[0.057,0.500,0.426,0.019] turns in the same form as before. The
+[0.062,0.465,0.419,0.031] natural reaction is to try harder each
+[0.059,0.438,0.423,0.022] time, and each time the result is the
+[0.057,0.409,0.073,0.013] same.
+[0.059,0.368,0.423,0.022] When a problem keeps coming back,
+[0.059,0.338,0.423,0.019] something keeps producing it.
+[0.059,0.306,0.423,0.024] Systems thinking is the habit of look-
+[0.057,0.278,0.426,0.022] ing for that cause and changing it, in-
+[0.057,0.248,0.429,0.022] stead of dealing with the same prob-
+[0.054,0.220,0.278,0.019] lem over and over again.
+[0.507,0.653,0.431,0.017] one-off, most people deal with it and move
+[0.520,0.631,0.032,0.011] on.
+[0.817,0.547,0.059,0.015] Event
+[0.698,0.446,0.068,0.013] Pattern
+[0.685,0.353,0.092,0.018] Structure
+[0.512,0.252,0.426,0.017] Picture someone who runs out of money a
+[0.520,0.228,0.418,0.017] few days before every payday. Running out
+[0.512,0.205,0.429,0.017] once is an event. Running out every month is
+[0.515,0.181,0.423,0.019] a pattern. Under the pattern there is a
+[0.054,0.153,0.326,0.024] O1 Look BELOW THE
+[0.054,0.123,0.113,0.022] EVENT
+[0.512,0.157,0.426,0.017] structure: the habits and arrangements that
+[0.515,0.134,0.423,0.017] make the pattern happen. Here, the structure
+[0.515,0.112,0.420,0.015] might be that all the money sits in one ac-
+[0.062,0.081,0.877,0.031] The first thing you notice about any problem count and gets spent as it comes in. Most
+[0.057,0.065,0.881,0.017] is the moment it goes wrong. That moment is people put their effort into the event, where
+[0.059,0.041,0.879,0.017] called an event. Because an event looks like a effort changes the least. The same effort
+
+### source/images/02.jpg ###
+[0.059,0.946,0.464,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.059,0.901,0.434,0.017] spent on the structure stops the event from
+[0.496,0.889,0.372,0.031] 03 STOcKS AnD FLows
+[0.059,0.873,0.128,0.022] coming back.
+[0.242,0.838,0.051,0.012] RULE
+[0.073,0.812,0.402,0.017] When the same problem happens twice, stop just
+[0.073,0.787,0.394,0.019] fixing it. Look at what happened right before it
+[0.078,0.767,0.380,0.015] both times. That is usually where the cause is.
+[0.507,0.858,0.431,0.017] A stock is an amount that builds up over
+[0.518,0.834,0.420,0.017] time, like the water in a bath. A flow is the
+[0.512,0.810,0.426,0.017] rate at which that amount goes up or down,
+[0.512,0.787,0.426,0.019] like the tap filling the bath and the drain
+[0.512,0.762,0.426,0.027] emptying it. The water level only rises while
+[0.515,0.741,0.423,0.015] more comes in through the tap than goes out
+[0.518,0.718,0.173,0.017] through the drain.
+[0.054,0.694,0.345,0.024] 02 WHAT A SYSTEM Is
+[0.057,0.659,0.423,0.017] A system is a set of parts that affect each oth-
+[0.059,0.636,0.423,0.018] er and work together towards a purpose. A
+[0.059,0.612,0.423,0.017] pile of sand has parts too, but the grains do
+[0.059,0.588,0.423,0.017] nothing to each other, so it is only a heap. In
+[0.057,0.565,0.426,0.017] a system, each part changes what the other
+[0.059,0.540,0.089,0.019] parts do.
+[0.671,0.601,0.062,0.017] Inflore
+[0.706,0.509,0.046,0.015] Stock
+[0.305,0.500,0.057,0.013] Purpose
+[0.620,0.463,0.030,0.019] o
+[0.728,0.444,0.086,0.016] • Outfor
+[0.181,0.371,0.046,0.011] A heap
+[0.310,0.371,0.054,0.011] A system
+[0.062,0.328,0.423,0.017] The connections between the parts, and the
+[0.057,0.304,0.426,0.017] purpose of the whole, matter more than the
+[0.059,0.280,0.423,0.018] parts themselves. This is why replacing one
+[0.057,0.256,0.426,0.017] part usually changes less than people expect.
+[0.059,0.233,0.423,0.019] If the connections and the purpose stay the
+[0.059,0.209,0.423,0.017] same, the new part soon behaves like the old
+[0.059,0.185,0.323,0.017] one, and the old result comes back.
+[0.243,0.147,0.051,0.013] RULE
+[0.070,0.121,0.399,0.019] Before you change one thing in your life, look at
+[0.059,0.097,0.423,0.020] everything around it that will stay the same. If all
+[0.089,0.075,0.358,0.017] of that stavs the same, the old problem will
+[0.181,0.052,0.170,0.017] probably come back.
+[0.512,0.386,0.426,0.018] Many of the things you care about are stocks,
+[0.515,0.361,0.424,0.022] and savings are the clearest example. You can-
+[0.515,0.340,0.423,0.017] not change a stock directly. You can only
+[0.515,0.317,0.426,0.017] change what flows in and what flows out, and
+[0.520,0.295,0.418,0.015] then the level follows slowly. This is why one
+[0.512,0.267,0.426,0.020] good month of saving barely shows. People
+[0.512,0.246,0.426,0.017] often give up because they keep checking the
+[0.515,0.222,0.423,0.017] level, which hardly moves, when the thing
+[0.518,0.198,0.294,0.017] they actually control is the flow.
+[0.701,0.146,0.051,0.011] RULE
+[0.531,0.118,0.394,0.022] Decide what you want more of, such as savings.
+[0.520,0.097,0.416,0.023] Write down what adds to it and what takes away
+[0.544,0.073,0.361,0.020] from it. Work on those two things, and stop
+[0.606,0.050,0.237,0.019] checking the total every day.
+
+### source/images/03.jpg ###
+[0.062,0.946,0.464,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.054,0.890,0.386,0.031] 04 REINFORCING LOOPS
+[0.057,0.858,0.426,0.017] Some things grow because of their own size.
+[0.062,0.836,0.420,0.015] Savings earn interest, the interest is added to
+[0.057,0.810,0.426,0.017] the savings, and the next year the larger
+[0.059,0.789,0.423,0.017] amount earns even more interest. This is a
+[0.059,0.765,0.423,0.017] reinforcing loop: the more there is of
+[0.062,0.741,0.280,0.018] something, the faster it grows.
+[0.501,0.899,0.437,0.019] that keeps pulling something back to a set
+[0.515,0.879,0.054,0.013] level.
+[0.660,0.817,0.081,0.013] Heating off
+[0.596,0.774,0.027,0.019] 20°
+[0.655,0.728,0.073,0.016] Heating on
+[0.243,0.677,0.057,0.013] Savings
+[0.251,0.614,0.038,0.006] repeats
+[0.156,0.582,0.084,0.015] Larger sum
+[0.313,0.582,0.054,0.011] Interest
+[0.833,0.700,0.038,0.013] Time
+[0.515,0.662,0.423,0.017] People have set levels too, and they work the
+[0.515,0.638,0.423,0.017] same way. Body weight is a common one.
+[0.512,0.616,0.426,0.017] After a diet, the body tends to drift back to
+[0.512,0.593,0.426,0.015] the weight it is used to. When you push
+[0.515,0.567,0.423,0.017] against a balancing loop with willpower
+[0.515,0.545,0.426,0.017] alone, it pushes back, which is why a burst of
+[0.520,0.524,0.415,0.015] effort works for a while and then fades. A
+[0.512,0.496,0.429,0.020] change only lasts when the set level itself
+[0.518,0.476,0.070,0.011] moves.
+[0.057,0.494,0.429,0.019] The same loop can work against you. Debt
+[0.059,0.470,0.420,0.019] grows in exactly the same way, because un-
+[0.057,0.446,0.426,0.017] paid interest is added to the debt and then
+[0.057,0.422,0.426,0.017] gets charged interest as well. A reinforcing
+[0.057,0.399,0.423,0.017] loop starts slowly and then speeds up, so by
+[0.057,0.377,0.426,0.017] the time it is easy to notice, it is already hard
+[0.056,0.353,0.078,0.014] to stop.
+[0.698,0.433,0.054,0.011] RULE
+[0.539,0.405,0.380,0.019] If you keep ending up back where you started,
+[0.531,0.384,0.396,0.017] more willpower will not fix it. Find what Keeps
+[0.569,0.358,0.315,0.020] pulling you back and change that first.
+[0.237,0.317,0.057,0.006] RITTE
+[0.062,0.287,0.415,0.019] Look for something in your life that keeps feeding
+[0.065,0.263,0.410,0.020] itself and getting worse, like a growing debt. Stop
+[0.148,0.241,0.243,0.018] it early, while it is still small.
+[0.054,0.168,0.345,0.026] 05 BALANCING LOOPS
+[0.059,0.136,0.423,0.018] A thermostat keeps a room at the same tem-
+[0.059,0.112,0.420,0.017] perature. When the room gets colder than
+[0.059,0.086,0.426,0.019] the setting, the heating turns on. When it
+[0.059,0.065,0.423,0.017] gets warmer than the setting, the heating
+[0.062,0.041,0.437,0.017] turns off. This is a balancing loop: a loop
+[0.509,0.286,0.178,0.024] 06 DELAYS
+[0.509,0.254,0.429,0.015] Most actions take time to show a result. The
+[0.515,0.226,0.423,0.019] gap between doing something and seeing
+[0.512,0.205,0.426,0.017] what it did is called a delay, and delays cause
+[0.515,0.181,0.423,0.017] more bad decisions than almost anything
+[0.518,0.162,0.046,0.013] else.
+[0.542,0.134,0.396,0.017] A shower shows how. You turn the tap to-
+[0.512,0.110,0.426,0.017] wards hot and nothing seems to happen, so
+[0.509,0.088,0.429,0.017] you turn it further. A few seconds later the
+[0.515,0.065,0.423,0.017] water is far too hot, because the first turn was
+[0.509,0.041,0.429,0.017] already enough and the hot water only
+
+### source/images/04.jpg ###
+[0.059,0.946,0.466,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.062,0.901,0.876,0.017] needed time to travel through the pipe. Life hours in the day, and the growth stops. The
+[0.057,0.873,0.879,0.023] is full of slower versions of this, where the de-frustrating part is that the method that creat-
+[0.057,0.853,0.881,0.017] lay lasts months instead of seconds. When ed the growth cannot remove the limit.
+[0.059,0.830,0.423,0.017] nothing seems to happen at first, people ei-
+[0.518,0.828,0.420,0.019] Working longer hours got the business this
+[0.057,0.806,0.881,0.017] ther push much too hard or give up just be-far, but longer hours cannot take it further,
+[0.062,0.784,0.202,0.015] fore the result arrives.
+[0.515,0.782,0.423,0.017] because hours are now the thing in short sup-
+[0.515,0.759,0.423,0.017] ply. When your progress goes flat, it usually
+[0.515,0.737,0.375,0.015] means you have reached a limit like this.
+[0.191,0.717,0.086,0.018] Tap turned
+[0.213,0.664,0.054,0.015] Delay
+[0.698,0.694,0.057,0.011] RULE
+[0.520,0.668,0.412,0.017] When your progress stops, doing more of the same
+[0.526,0.644,0.404,0.017] will not help. Find out what you have run out of,
+[0.677,0.623,0.105,0.016] and fix that.
+[0.323,0.621,0.102,0.009] Water warms
+[0.385,0.593,0.040,0.013] Time
+[0.245,0.552,0.049,0.011] RULE
+[0.065,0.526,0.412,0.019] After you make a change, give it time to work. At
+[0.075,0.500,0.383,0.022] first, judge yourself only on whether you kept
+[0.159,0.476,0.218,0.022] doing it, not on the result.
+[0.054,0.402,0.365,0.033] 07 LIMITs TO GROWTH
+[0.059,0.371,0.426,0.019] Nothing grows forever. Growth always de-
+[0.059,0.349,0.423,0.017] pends on something that is in limited supply,
+[0.057,0.325,0.426,0.017] and when that runs short, growth slows down
+[0.062,0.302,0.358,0.017] and then stops, however hard you push.
+[0.509,0.550,0.278,0.022] 08 BOTTLENECKS
+[0.507,0.511,0.431,0.019] In any process with several steps, the slowest
+[0.512,0.489,0.426,0.017] step decides how fast the whole process can
+[0.515,0.466,0.423,0.017] go. That slowest step is called the
+[0.515,0.444,0.127,0.015] bottleneck.
+[0.539,0.418,0.396,0.017] Picture a restaurant kitchen where every
+[0.515,0.396,0.423,0.015] meal passes through five steps. Four of the
+[0.512,0.371,0.426,0.019] steps can handle forty meals an hour, but the
+[0.515,0.349,0.423,0.017] grill can only cook fifteen. So the kitchen
+[0.512,0.325,0.426,0.017] serves fifteen meals an hour, however fast the
+[0.520,0.302,0.418,0.017] other steps work. Hiring a faster waiter
+[0.512,0.278,0.426,0.017] changes nothing, because every meal still
+[0.515,0.254,0.423,0.017] waits for the grill. Improving any step other
+[0.512,0.231,0.426,0.017] than the bottleneck feels productive, but it is
+[0.518,0.209,0.127,0.015] wasted work.
+[0.256,0.179,0.059,0.011] Growth
+[0.623,0.157,0.027,0.011] 40
+[0.377,0.127,0.038,0.011] Time
+[0.062,0.086,0.420,0.019] A small business run by one owner is a clear
+[0.062,0.065,0.420,0.017] case. At first the business grows as fast as the
+[0.059,0.043,0.423,0.015] owner can work. Then the owner runs out of
+[0.714,0.043,0.032,0.011] Grill
+
+### source/images/05.jpg ###
+[0.059,0.946,0.464,0.013] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.240,0.899,0.054,0.011] RULE
+[0.062,0.873,0.418,0.017] Write down every step between you and what you
+[0.057,0.849,0.426,0.019] want. Find the step where things get stuck, and fix
+[0.070,0.828,0.402,0.015] only that one. After that, a different step will be
+[0.154,0.802,0.226,0.017] the slowest, so check again.
+[0.504,0.894,0.404,0.022] I0 SYSTEMS OVER GOALs
+[0.515,0.858,0.423,0.017] A goal is the result you want. A system is
+[0.512,0.836,0.426,0.017] what you actually do on an ordinary day. The
+[0.512,0.810,0.426,0.019] two are easy to confuse, but only the system
+[0.515,0.789,0.162,0.015] produces results.
+[0.054,0.731,0.342,0.024] 09 LEVERAGE POINTS
+[0.057,0.696,0.426,0.017] In every system there are a few places where
+[0.057,0.672,0.423,0.020] a small change produces a large result. These
+[0.057,0.649,0.426,0.019] are called leverage points, and they are
+[0.057,0.627,0.426,0.017] rarely where most of the effort goes. Effort
+[0.059,0.601,0.423,0.020] usually goes where the problem is visible,
+[0.059,0.578,0.420,0.019] while the leverage sits further back, at what-
+[0.062,0.556,0.253,0.017] ever is causing the problem.
+[0.588,0.735,0.113,0.015] The same goal
+[0.596,0.687,0.121,0.018] Routine changed
+[0.736,0.612,0.143,0.015] Routine unchanged
+[0.332,0.476,0.089,0.017] Large result
+[0.164,0.454,0.081,0.016] Small push
+[0.520,0.552,0.420,0.017] Think of everyone who starts a diet. They all
+[0.515,0.528,0.423,0.017] have the same goal, which is to lose weight.
+[0.512,0.509,0.426,0.013] Some of them succeed and most of them do
+[0.515,0.481,0.423,0.017] not, so the goal cannot be what makes the
+[0.518,0.459,0.420,0.017] difference. The difference is in what each
+[0.515,0.434,0.423,0.019] person actually eats and does on an ordinary
+[0.512,0.412,0.426,0.017] day. Your current results are an honest read-
+[0.520,0.388,0.420,0.017] out of your current routine, and a bigger goal
+[0.515,0.362,0.423,0.020] changes nothing until the routine changes
+[0.518,0.343,0.073,0.015] with it.
+[0.062,0.351,0.420,0.020] Saving money is a good example. Deciding
+[0.057,0.328,0.423,0.017] every evening to spend less takes effort every
+[0.062,0.304,0.420,0.019] single day, and it often fails. Setting up one
+[0.057,0.282,0.426,0.015] automatic transfer to a savings account on
+[0.059,0.259,0.423,0.015] payday takes a few minutes, and after that it
+[0.059,0.235,0.420,0.017] works every month without any further ef-
+[0.057,0.211,0.426,0.017] fort. That is what a good leverage point looks
+[0.062,0.188,0.420,0.017] like: a change you make once that keeps
+[0.062,0.164,0.197,0.018] working without you.
+[0.240,0.125,0.057,0.011] RULE
+[0.073,0.099,0.394,0.017] Before you put in daily effort, look for a change
+[0.070,0.075,0.399,0.017] you can make once that will keep working on its
+[0.245,0.054,0.049,0.013] oren.
+[0.704,0.300,0.051,0.011] RULE
+[0.526,0.272,0.404,0.022] For every goal, decide what you will do each day
+[0.531,0.248,0.396,0.019] and at what time. Then focus on doing that, not
+[0.677,0.226,0.100,0.017] on the goal.
+[0.509,0.144,0.400,0.038] II THE SETUP PRODUCES
+[0.512,0.123,0.264,0.022] THE BEHAVIOUR
+[0.517,0.084,0.421,0.027] When someone behaves badly, people usually
+[0.512,0.064,0.426,0.018] blame their character and call them lazy or
+[0.512,0.041,0.426,0.017] careless. More often, the behaviour comes
+
+### source/images/06.jpg ###
+[0.059,0.946,0.466,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.057,0.901,0.431,0.017] from the situation the person is in. If you put
+[0.059,0.877,0.423,0.017] a different person into exactly the same job
+[0.059,0.853,0.423,0.017] and situation, they will usually end up acting
+[0.062,0.830,0.315,0.017] much like the person before them.
+[0.507,0.898,0.432,0.024] need the fix more often, or in bigger
+[0.518,0.877,0.280,0.017] amounts, than you did before.
+[0.596,0.812,0.108,0.017] The gap grows
+[0.245,0.761,0.111,0.013] One step: done
+[0.119,0.696,0.127,0.009] (+==
+[0.208,0.659,0.132,0.015] Six steps: skipped
+[0.062,0.612,0.420,0.020] The same is true for you. You tend to do
+[0.062,0.588,0.420,0.017] whatever is easiest to start, and you skip
+[0.059,0.567,0.423,0.017] whatever takes many steps. Willpower is one
+[0.062,0.543,0.418,0.017] of the weakest tools you have. Your surround-
+[0.057,0.519,0.423,0.018] ings are one of the strongest, because they
+[0.059,0.496,0.423,0.017] shape what you do all day without you
+[0.059,0.471,0.087,0.019] noticing.
+[0.830,0.698,0.051,0.011] Months
+[0.698,0.651,0.057,0.011] RULE
+[0.539,0.623,0.380,0.020] Before you use a quick fix, ask whether it will
+[0.539,0.601,0.380,0.017] make the problem worse later. If you need the
+[0.528,0.578,0.402,0.019] same fix more and more often, the fix has become
+[0.676,0.553,0.103,0.018] the problem.
+[0.240,0.431,0.054,0.011] RULE
+[0.067,0.405,0.410,0.019] Make the things you want to do easy to start, and
+[0.067,0.381,0.404,0.019] make the things you want to avoid hard to reach.
+[0.509,0.478,0.151,0.027] 13 SLACK
+[0.512,0.448,0.426,0.017] A system that runs at full capacity has no
+[0.512,0.422,0.426,0.017] room to absorb a surprise. Spare capacity
+[0.512,0.401,0.380,0.017] that you keep on purpose is called slack.
+[0.631,0.353,0.065,0.007] × Durorase
+[0.054,0.310,0.315,0.024] 12 FIXES ThAT FAIL
+[0.057,0.276,0.426,0.017] Some fixes make a problem go away for now
+[0.059,0.254,0.224,0.015] and make it worse later.
+[0.081,0.228,0.399,0.017] Picture someone who runs short of money
+[0.057,0.205,0.426,0.017] at the end of the month and covers the gap
+[0.059,0.183,0.423,0.015] with a credit card. The next month starts
+[0.059,0.157,0.426,0.020] with the card repayment and interest on top
+[0.062,0.134,0.423,0.017] of the normal bills, so the gap is bigger, and
+[0.062,0.110,0.423,0.017] the card comes out again. A fix like this feels
+[0.062,0.088,0.423,0.015] right because the relief comes quickly and the
+[0.062,0.065,0.420,0.017] cost comes later, when it is hard to connect
+[0.057,0.039,0.442,0.019] to the fix. The warning sign is simple: you
+[0.639,0.222,0.057,0.014] No slack
+[0.774,0.222,0.035,0.011] Slack
+[0.518,0.181,0.420,0.017] A schedule with every hour filled shows the
+[0.509,0.157,0.429,0.017] problem. It works on a day when nothing
+[0.515,0.133,0.426,0.020] goes wrong, but one late train throws off
+[0.515,0.110,0.423,0.019] everything that comes after it. Slack looks
+[0.512,0.088,0.426,0.017] like waste on a normal day, but it is what
+[0.515,0.062,0.423,0.020] keeps things standing on a bad one. Savings
+[0.509,0.041,0.429,0.017] and free time are both slack, and people cut
+
+### source/images/07.jpg ###
+[0.059,0.946,0.466,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.059,0.901,0.429,0.017] them first, because nothing breaks right away
+[0.059,0.874,0.135,0.020] when they do.
+[0.240,0.838,0.054,0.007] RITE
+[0.067,0.810,0.404,0.017] Leave some of your money and some of your time
+[0.078,0.787,0.385,0.017] unplanned on purpose, so one surprise does not
+[0.173,0.761,0.194,0.019] knock everything over.
+[0.512,0.899,0.426,0.019] Earning more does not touch this loop. The
+[0.515,0.877,0.423,0.017] leverage point is the order in which his mon-
+[0.518,0.853,0.418,0.017] ey moves. If the $600 goes into a savings ac-
+[0.512,0.830,0.426,0.017] count automatically on payday, before he can
+[0.515,0.806,0.423,0.017] spend it, his spending settles around what is
+[0.515,0.784,0.046,0.015] left.
+[0.054,0.688,0.369,0.026] I4 WORKED CASE: THE
+[0.054,0.659,0.402,0.022] PAY RISE THAT CHAnGEs
+[0.054,0.629,0.162,0.022] NOTHING
+[0.062,0.595,0.420,0.017] Tom earns $3,000 a month and saves noth-
+[0.057,0.569,0.426,0.020] ing. He gets a pay rise to $3,600 and expects
+[0.057,0.547,0.429,0.017] to save the extra $600 every month. A year
+[0.057,0.524,0.251,0.017] later, he still saves nothing.
+[0.251,0.453,0.065,0.015] Income
+[0.084,0.435,0.067,0.015] $3,600
+[0.358,0.379,0.084,0.017] Spending
+[0.083,0.353,0.068,0.019] $3,000
+[0.504,0.716,0.388,0.026] IS WORKED CASE: BUSY
+[0.515,0.688,0.377,0.024] ALL DAY AND NOTHING
+[0.499,0.657,0.175,0.024] FINISHED
+[0.518,0.623,0.420,0.017] Anna is a designer who works nine hours a
+[0.518,0.599,0.423,0.017] day, yet ends every week with a long list of
+[0.512,0.578,0.426,0.015] half-finished projects. She decides she needs
+[0.512,0.552,0.208,0.017] to work longer hours.
+[0.542,0.530,0.396,0.018] Each of her projects goes through four
+[0.512,0.504,0.426,0.017] steps: taking the brief, designing, getting the
+[0.515,0.481,0.423,0.019] client's approval, and making the final files.
+[0.518,0.457,0.420,0.020] Her own steps take about a day each. Getting
+[0.515,0.435,0.423,0.017] approval from the client takes about a week.
+[0.518,0.412,0.420,0.017] While she waits, she starts another project,
+[0.515,0.388,0.420,0.017] so the number of open projects keeps grow-
+[0.515,0.364,0.423,0.017] ing, and all of them are stuck at the same
+[0.515,0.341,0.054,0.015] step.
+[0.205,0.291,0.067,0.015] Pay rise
+[0.353,0.291,0.100,0.015] A year later
+[0.057,0.250,0.426,0.019] Looking at it as a system makes the reason
+[0.062,0.228,0.420,0.017] clear. The event is an empty bank account at
+[0.057,0.205,0.426,0.017] the end of the month. The pattern is that his
+[0.062,0.181,0.420,0.017] account is empty every month, whatever he
+[0.059,0.159,0.420,0.015] earns. The structure underneath is a balanc-
+[0.057,0.134,0.426,0.017] ing loop: his spending slowly rises until it
+[0.062,0.112,0.423,0.015] matches his income. Each new expense
+[0.062,0.088,0.420,0.017] seemed affordable at the time he chose it, so
+[0.062,0.065,0.420,0.017] the extra $60o was spent before he noticed it
+[0.059,0.041,0.089,0.013] was gone.
+[0.553,0.287,0.051,0.017] Brief
+[0.552,0.246,0.064,0.016] Design
+[0.555,0.207,0.089,0.017] Approval
+[0.555,0.168,0.084,0.017] Final files
+[0.698,0.284,0.049,0.017] aday
+[0.701,0.248,0.046,0.013] a day
+[0.728,0.209,0.070,0.013] , a week
+[0.695,0.168,0.051,0.015] a day
+[0.512,0.112,0.426,0.017] Approval is the bottleneck, and extra hours
+[0.512,0.086,0.423,0.019] of design only make the pile in front of it big
+[0.517,0.062,0.421,0.020] ger. The useful change is at the approval step
+[0.515,0.041,0.423,0.017] itself: she books the approval call on the day
+
+### source/images/08.jpg ###
+[0.059,0.946,0.466,0.011] HOW TO USE SYSTEMS THINKING TO WIN AT LIFE
+[0.059,0.901,0.434,0.017] a project starts, and takes on no new project
+[0.496,0.888,0.431,0.028] I7 FOUR PLaCES TO PUSH,
+[0.059,0.875,0.218,0.017] while three are waiting.
+[0.509,0.862,0.305,0.022] FROM WEAKEST TO
+[0.507,0.832,0.194,0.022] STRONGEST
+[0.054,0.802,0.313,0.026] 16 How TO DRAW A
+[0.051,0.772,0.353,0.024] SYSTEM ON ONE PAGE
+[0.512,0.797,0.426,0.017] Not every change to a system is worth the
+[0.515,0.774,0.423,0.017] same. These four kinds of change are listed
+[0.520,0.750,0.313,0.017] from the weakest to the strongest.
+[0.057,0.737,0.426,0.017] Most systems have too many connections to
+[0.057,0.713,0.423,0.018] keep in your head at once. Drawing one on a
+[0.057,0.690,0.426,0.017] single sheet of paper makes the connections
+[0.059,0.668,0.108,0.013] easy to see.
+[0.801,0.705,0.054,0.013] The aim
+[0.747,0.679,0.035,0.011] Rules
+[0.677,0.653,0.043,0.011] Habits
+[0.606,0.627,0.049,0.006] Amount
+[0.089,0.567,0.057,0.015] Salary
+[0.353,0.575,0.046,0.013] Rent
+[0.224,0.519,0.070,0.017] Savings
+[0.323,0.518,0.122,0.020] - Eating out
+[0.089,0.474,0.086,0.018] Side work
+[0.350,0.465,0.089,0.019] Card debt
+[0.358,0.418,0.049,0.015] a loop
+[0.062,0.370,0.361,0.021] I In the middle of the page, write the
+[0.094,0.349,0.377,0.015] amount you want to change, such as your
+[0.092,0.325,0.078,0.015] savings.
+[0.059,0.293,0.412,0.019] 2 On the left, write everything that adds to
+[0.094,0.269,0.345,0.020] it. On the right, write everything that
+[0.094,0.250,0.175,0.015] takes away from it.
+[0.059,0.216,0.030,0.015] 3
+[0.092,0.220,0.313,0.015] Draw an arrow from each item to
+[0.094,0.194,0.369,0.017] everything it affects, including the other
+[0.094,0.170,0.173,0.017] items on the page.
+[0.059,0.138,0.420,0.019] 4 Follow the arrows and mark any path that
+[0.094,0.121,0.383,0.013] comes back to where it started. Those are
+[0.092,0.095,0.108,0.015] your loops.
+[0.057,0.062,0.377,0.017] 5 Circle the item with the most arrows
+[0.089,0.037,0.302,0.024] leaving it. That is where to start.
+[0.520,0.560,0.418,0.019] Amounts. Doing a little more or a little less
+[0.517,0.535,0.421,0.022] of something. This is where most effort goes,
+[0.518,0.513,0.307,0.017] and the system usually absorbs it.
+[0.512,0.481,0.426,0.022] Habits. What you do every day without de-
+[0.518,0.459,0.420,0.019] ciding. A habit changes a flow for good, so
+[0.512,0.434,0.426,0.022] the level keeps moving even after you stop
+[0.514,0.409,0.166,0.026] paying attention.
+[0.520,0.381,0.418,0.020] Rules. Decisions you make once, in advance,
+[0.515,0.360,0.423,0.015] so you never have to make them again. A rule
+[0.515,0.336,0.423,0.017] like "no phone in the bedroom" removes the
+[0.520,0.312,0.235,0.017] daily decision completely.
+[0.517,0.280,0.424,0.022] The aim. What the whole system is trying
+[0.518,0.259,0.420,0.017] to achieve. A person who works to look busy
+[0.515,0.235,0.423,0.017] and a person who works to get things fin-
+[0.518,0.211,0.418,0.017] ished will organise their whole day differently.
+[0.698,0.172,0.059,0.011] RULE
+[0.526,0.144,0.407,0.019] If a change has failed twice, stop trying harder at
+[0.520,0.123,0.415,0.017] the same level. Move to the next, stronger level on
+[0.693,0.101,0.070,0.016] this list.
