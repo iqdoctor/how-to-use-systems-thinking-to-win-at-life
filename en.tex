@@ -22,121 +22,225 @@
 \setlength{\columnsep}{8mm}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[L]{\fontsize{5.5}{6.5}\selectfont\MakeUppercase{How to Use Systems Thinking to Win at Life}}
-\fancyhead[R]{\fontsize{6}{7}\selectfont\thepage}
-\renewcommand{\headrulewidth}{0.25pt}
+\fancyhead[L]{\raisebox{-17pt}[0pt][0pt]{\scalebox{1.95}[1]{\fontsize{5.5}{6.5}\selectfont\MakeUppercase{How to Use Systems Thinking to Win at Life}}}}
+\fancyhead[R]{\raisebox{-17pt}[0pt][0pt]{\fontsize{6}{7}\selectfont\thepage}}
+\renewcommand{\headrulewidth}{0pt}
 \renewcommand{\footrulewidth}{0pt}
-\newcommand{\Sec}[2]{\par\vspace{3pt}{\fontsize{10.5}{12}\selectfont\color{brick}\bfseries #1\quad}{\fontsize{10.5}{12}\selectfont\bfseries\MakeUppercase{#2}}\par\vspace{4pt}}
-\newcommand{\Rule}[1]{\par\vspace{5pt}\hrule height .25pt\vspace{3pt}\begin{center}{\fontsize{6}{7}\selectfont\color{brick}\MakeUppercase{Rule}}\end{center}\vspace{-2pt}\begin{center}\begin{minipage}{0.91\linewidth}\centering\itshape\fontsize{8}{9.5}\selectfont #1\end{minipage}\end{center}\vspace{3pt}\hrule height .25pt\vspace{5pt}}
-\newcommand{\Sketch}[1]{\par\vspace{4pt}\begin{center}\begin{tikzpicture}[x=1.5mm,y=1.5mm,every node/.style={font=\fontsize{6.7}{7.8}\selectfont}]#1\end{tikzpicture}\end{center}\vspace{4pt}}
-\newcommand{\SketchSmall}[1]{\par\vspace{2pt}\begin{center}\begin{tikzpicture}[x=1.1mm,y=1.1mm,every node/.style={font=\fontsize{5.7}{6.7}\selectfont}]#1\end{tikzpicture}\end{center}\vspace{2pt}}
-\newcommand{\PairStart}{\noindent\begin{minipage}[t]{0.475\textwidth}\vspace{0pt}}
-\newcommand{\PairMid}{\end{minipage}\hfill\begin{minipage}[t]{0.475\textwidth}\vspace{0pt}}
+
+\newcommand{\Sec}[2]{\par\vspace{2pt}{\fontsize{15.5}{17}\selectfont\color{brick}\itshape #1\quad}{\fontsize{16.2}{18}\selectfont\mdseries\addfontfeatures{LetterSpace=1.8}\textsc{#2}\addfontfeatures{LetterSpace=0}}\par\vspace{2pt}}
+
+\newcommand{\Rule}[1]{\par\vspace{4pt}\hrule height .25pt\vspace{2pt}\begin{center}{\fontsize{8}{9}\selectfont\color{brick}\MakeUppercase{Rule}}\end{center}\vspace{-2pt}\begin{center}\begin{minipage}{0.96\linewidth}\centering\itshape\fontsize{11}{13.5}\selectfont #1\end{minipage}\end{center}\vspace{2pt}\hrule height .25pt\vspace{4pt}}
+
+\newcommand{\Sketch}[1]{\par\vspace{3pt}\begin{center}\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]#1\end{tikzpicture}\end{center}\vspace{3pt}}
+
+\newcommand{\SketchSmall}[1]{\par\vspace{1pt}\begin{center}\begin{tikzpicture}[x=1.3mm,y=1.3mm,every node/.style={font=\fontsize{7}{8}\selectfont}]#1\end{tikzpicture}\end{center}\vspace{1pt}}
+
+\newcommand{\PairStart}{
+\noindent\begin{minipage}[t]{0.47\textwidth}\vspace{0pt}}
+
+\newcommand{\PairMid}{\end{minipage}\begin{tikzpicture}[remember picture,overlay]\draw[line width=.25pt] ([yshift=-12mm]current page.north) -- ([yshift=-238mm]current page.north);\end{tikzpicture}\hfill\begin{minipage}[t]{0.47\textwidth}\vspace{0pt}}
+
+\newcommand{\CoverPairMid}{\end{minipage}\begin{tikzpicture}[remember picture,overlay]\draw[line width=.25pt] ([yshift=-80mm]current page.north) -- ([yshift=-238mm]current page.north);\end{tikzpicture}\hfill\begin{minipage}[t]{0.47\textwidth}\vspace{0pt}}
+
 \newcommand{\PairEnd}{\end{minipage}\par}
+
 \newcommand{\BookPage}[2]{\clearpage\setcounter{page}{#1}\PairStart #2\PairMid}
 
 \begin{document}
-\fontsize{10}{16}\selectfont
+\fontsize{11.8}{15.5}\selectfont
 \thispagestyle{empty}
 \begin{center}
-\vspace*{3mm}\rule{0.78\textwidth}{0.35pt}\\[4mm]
-{\fontsize{29}{32}\selectfont How to Use}\\[0.5mm]
-{\fontsize{32}{35}\selectfont\itshape\color{brick} Systems Thinking}\\[0.5mm]
-{\fontsize{28}{31}\selectfont to Win at Life}\\[3mm]
+\vspace*{-10mm}\rule{0.78\textwidth}{0.35pt}\\[4mm]
+{\scalebox{1.05}[.88]{\fontsize{48}{51}\selectfont How to Use}}\\[7mm]
+{\scalebox{0.82}[1.15]{\fontsize{50}{53}\selectfont\itshape\color{brick} Systems Thinking}}\\[1mm]
+{\scalebox{1.1}[1]{\fontsize{46}{49}\selectfont to Win at Life}}\\[1mm]
 \rule{0.78\textwidth}{0.35pt}
 \end{center}
-\vspace{2mm}
+\vspace{0mm}
 \PairStart
-Most problems in life are not new problems. They are old problems that keep coming back. You fix something, it goes away for a while, and then it returns in the same form as before. The natural reaction is to try harder each time, and each time the result is the same.
+\fontsize{15}{20.5}\selectfont
+
+\noindent\hangindent=20mm\hangafter=-4\llap{\hspace{1.8mm}\raisebox{7pt}{\scalebox{1.15}[.65]{\fontsize{64}{66}\selectfont M}}\hspace{2mm}}ost problems in life are not new problems. They are old problems that keep coming back. You fix something, it goes away for a while, and then it returns in the same form as before. The natural reaction is to try harder each time, and each time the result is the same.
 
 When a problem keeps coming back, something keeps producing it. Systems thinking is the habit of looking for that cause and changing it, instead of dealing with the same problem over and over again.
 
-\Sec{01}{Look Below the Event}
-The first thing you notice about any problem is the moment it goes wrong. That moment is called an event. Because an event looks like a one-off, most people deal with it and move on.
-\Sketch{\draw[thick] (16,24)--(26,15)--(32,8)--(24,0)--(8,0)--(0,8)--(6,15)--cycle; \draw[thick] (6,15)--(26,15); \draw[thick] (0,8)--(32,8); \node[anchor=west] at (37,19){Event}; \node[anchor=west] at (37,11){Pattern}; \node[anchor=west] at (37,3){Structure};}
-\PairMid
-Picture someone who runs out of money a few days before every payday. Running out once is an event. Running out every month is a pattern. Under the pattern there is a structure: the habits and arrangements that make the pattern happen. Here, the structure might be that all the money sits in one account and gets spent as it comes in. Most people put their effort into the event, where effort changes the least. The same effort spent on the structure stops the event from coming back.
+\Sec{01}{Look Below the\\Event}
+The first thing you notice about any problem is the moment it goes wrong. That moment is called an event. Because an event looks like a
+\CoverPairMid
+one-off, most people deal with it and move on.
+\vspace{9mm}
+\Sketch{\begin{scope}[xscale=.84,yscale=1.4]
+% A clear event tip sits above the waterline; the pattern is single-hatched, while the deeper structure is crosshatched.
+\begin{scope}\clip (6,10)--(26,10)--(32,0)--(24,-7)--(8,-7)--(0,0)--cycle;
+\foreach \x in {-15,-10,...,35}{\draw[brick] (\x,-7)--(\x+22,10);}
+\end{scope}
+\begin{scope}\clip (0,0)--(32,0)--(24,-7)--(8,-7)--cycle;
+\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x+14,0);}
+\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x-14,0);}
+\end{scope}
+\draw[thick] (16,24)--(26,10)--(32,0)--(24,-7)--(8,-7)--(0,0)--(6,10)--cycle;
+\draw[thick] (6,10)--(26,10); \draw[thick] (0,0)--(32,0);
+\draw[thin] (-4,10)--(-1,10) (32,10)--(35,10) (-3,8)--(-1,8) (32,8)--(35,8);
+\draw[thin] (25,18)--(36,20);
+
+\node[anchor=west] at (37,19){Event};
+\node[fill=white,inner sep=1pt] at (16,5){Pattern};
+\node[fill=white,inner sep=1pt] at (16,-3.5){Structure};\end{scope}}
+\vspace{0mm}
+Picture someone who runs out of money a few days before every payday. Running out once is an event. Running out every month is a pattern. Under the pattern there is a structure: the habits and arrangements that make the pattern happen. Here, the structure might be that all the money sits in one account and gets spent as it comes in. Most people put their effort into the event, where effort changes the least. The same effort
 \PairEnd
 
 \BookPage{2}{
-\Rule{When the same problem happens twice, stop just fixing it. Look at what happened right before it both times. That is usually where the cause is.}
+\fontsize{12.5}{15}\selectfont
+spent on the structure stops the event from coming back.
+\vspace{-2mm}\Rule{When the same problem happens twice, stop just fixing it. Look at what happened right before it both times. That is usually where the cause is.}
+\vspace{0mm}
 \Sec{02}{What a System Is}
 A system is a set of parts that affect each other and work together towards a purpose. A pile of sand has parts too, but the grains do nothing to each other, so it is only a heap. In a system, each part changes what the other parts do.
 
+\vspace{5.5mm}
+\Sketch{\begin{scope}[xscale=1.15]\foreach \x/\y in {0/0,2/0,4/0,6/0,8/0,1/2,3/2,5/2,7/2,2/4,4/4,6/4,3/6,5/6,4/8}{\draw[thick] (\x,\y) circle (.8);} \begin{scope}[xshift=23.8mm]
+\node at (5,16){Purpose};\end{scope}
+\node at (4,-3){A heap}; \begin{scope}[xshift=23.8mm]\foreach \x/\y in {5/10,0/5,10/5,5/5,2.5/0,7.5/0}{\draw[thick] (\x,\y) circle (1.2);} \draw[brick,thick] (5,10)--(0,5)--(2.5,0)--(5,5)--(7.5,0)--(10,5)--(5,10); \draw[brick,thick] (0,5)--(5,5)--(10,5) (5,10)--(5,5) (5,5)--(2.5,0) (5,5)--(7.5,0); \draw[->,brick,thick] (5,10)--(5,14);
+\node at (5,-3){A system};\end{scope}\end{scope}}
 The connections between the parts, and the purpose of the whole, matter more than the parts themselves. This is why replacing one part usually changes less than people expect. If the connections and the purpose stay the same, the new part soon behaves like the old one, and the old result comes back.
-\Sketch{\foreach \x in {0,3,6}{\foreach \y in {0,3,6}{\draw[thick] (\x,\y) circle (.8);}} \node at (3,-3){A heap}; \foreach \x/\y in {0/0,5/0,2.5/4.5}{\draw[thick] (\x,\y) circle (1.2);} \draw[->,brick,thick] (1,0)--(4,0); \draw[->,brick,thick] (4.5,1)--(3,3.8); \draw[->,brick,thick] (2,3.8)--(.5,1); \node at (2.5,-3){A system}; \node at (2.5,8){Purpose};}
+\vspace{5mm}
 \Rule{Before you change one thing in your life, look at everything around it that will stay the same. If all of that stays the same, the old problem will probably come back.}
 }
 \PairMid
 \Sec{03}{Stocks and Flows}
 A stock is an amount that builds up over time, like the water in a bath. A flow is the rate at which that amount goes up or down, like the tap filling the bath and the drain emptying it. The water level only rises while more comes in through the tap than goes out through the drain.
-\Sketch{\draw[thick] (0,0)--(29,0)--(27,10)--(2,10)--cycle; \draw[thick] (0,10)--(29,10); \draw[blue!50!black] (3,5)--(26,5); \draw[thick] (9,18)--(9,11); \draw[->,thick] (9,18)--(9,12); \draw[thick] (25,1)--(25,-5); \draw[->,thick] (25,0)--(25,-5); \node at (9,21){Inflow}; \node at (15,7){Stock}; \node at (25,-8){Outflow};}
+\vspace{19.5mm}
+\Sketch{\begin{scope}[xscale=1.55,yscale=1.42]
+\draw[thick] (-1,10.4)--(30,10.4);
+\draw[thick] (0,10) .. controls (0.5,6) and (1.5,1) .. (4,0) .. controls (7,-1) and (10,-1) .. (14,-1) -- (15,-1) .. controls (20,-1) and (23,-1) .. (25,0) .. controls (27.5,1) and (28.5,6) .. (29,10);
+\draw[thick] (0,10)--(29,10);
+\draw[thick] (2,5.8) .. controls (3,5.2) and (4,6.4) .. (5,5.8) .. controls (6,5.2) and (7,6.4) .. (8,5.8) .. controls (9,5.2) and (10,6.4) .. (11,5.8) .. controls (12,5.2) and (13,6.4) .. (14,5.8) .. controls (15,5.2) and (16,6.4) .. (17,5.8) .. controls (18,5.2) and (19,6.4) .. (20,5.8) .. controls (21,5.2) and (22,6.4) .. (23,5.8) .. controls (24,5.2) and (25,6.4) .. (26,5.8) .. controls (27,5.2) and (28,6.4) .. (29,5.8);
+\foreach \y in {1,1.8,2.6,3.4,4.2,5}{\draw[brick] (3,\y)--(11,\y) (18,\y)--(26,\y);}
+
+\node at (16,13){Inflow};
+
+\node[fill=white,inner sep=1pt] at (14.5,3.2){Stock};
+\draw[thick] (8,10)--(8,18) arc (180:0:3) --(14,11);
+\draw[thick] (6,18)--(9,18);
+\fill[ink] (6,16) circle (.5);
+\draw[->,brick,dashed,thick] (11,14)--(11,7);
+
+\draw[thick] (15,-1)--(15,-4);
+\draw[->,brick,dashed,thick] (15,-2)--(15,-8);
+
+\node[anchor=west] at (18,-7){Outflow};
+\draw[thick] (4,0) .. controls (4,-2) and (2,-3) .. (2,-4) .. controls (2,-5) and (4,-5) .. (5,-4);
+\draw[thick] (25,0) .. controls (25,-2) and (27,-3) .. (27,-4) .. controls (27,-5) and (25,-5) .. (24,-4);
+\end{scope}}\vspace{-5mm}
 Many of the things you care about are stocks, and savings are the clearest example. You cannot change a stock directly. You can only change what flows in and what flows out, and then the level follows slowly. This is why one good month of saving barely shows. People often give up because they keep checking the level, which hardly moves, when the thing they actually control is the flow.
 \Rule{Decide what you want more of, such as savings. Write down what adds to it and what takes away from it. Work on those two things, and stop checking the total every day.}
 \PairEnd
 
 \BookPage{3}{
+\fontsize{11.4}{14.7}\selectfont
 \Sec{04}{Reinforcing Loops}
 Some things grow because of their own size. Savings earn interest, the interest is added to the savings, and the next year the larger amount earns even more interest. This is a reinforcing loop: the more there is of something, the faster it grows.
-\Sketch{\draw[->,brick,thick] (0,0) arc (210:-80:8mm); \draw[->,brick,thick] (12,0) arc (30:260:8mm); \node at (6,8){Savings}; \node at (-1,-5){Larger sum}; \node at (13,-5){Interest};}
+\vspace{15mm}\Sketch{\begin{scope}[xscale=1.45,yscale=1.35,yshift=-2mm,>=stealth]\draw[->,brick,line width=1.2pt] (0,0) .. controls (0,5) and (2,9) .. (5,10); \draw[->,brick,line width=1.2pt] (10,10) .. controls (14,7) and (14,3) .. (14,0); \draw[->,brick,line width=1.2pt] (12,0) .. controls (8,-3) and (4,-3) .. (1,0);
+\node at (7.5,11){Savings};
+\node at (7,3){repeats};
+\node at (0,-2){Larger sum};
+\node at (15,-2){Interest};\end{scope}}
 The same loop can work against you. Debt grows in exactly the same way, because unpaid interest is added to the debt and then gets charged interest as well. A reinforcing loop starts slowly and then speeds up, so by the time it is easy to notice, it is already hard to stop.
 \Rule{Look for something in your life that keeps feeding itself and getting worse, like a growing debt. Stop it early, while it is still small.}
+\vspace{19mm}
 \Sec{05}{Balancing Loops}
-A thermostat keeps a room at the same temperature. When the room gets colder than the setting, the heating turns on. When it gets warmer than the setting, the heating turns off. This is a balancing loop: a loop that keeps pulling something back to a set level.
-\Sketch{\draw[->] (0,0)--(35,0) node[right]{Time}; \draw[->] (0,0)--(0,20); \draw[dashed] (0,11)--(35,11) node[right]{Set point}; \draw[thick] (1,5) sin (8,5) cos (12,5) sin (16,5) cos (22,5) sin (27,5) cos (33,5); \node at (7,18){Heating off}; \node at (28,4){Heating on};}
+A thermostat keeps a room at the same temperature. When the room gets colder than the setting, the heating turns on. When it gets warmer than the setting, the heating turns off. This is a balancing loop: a loop
 }
 \PairMid
+that keeps pulling something back to a set level.
+\vspace{4mm}
+\Sketch{\begin{scope}[xscale=.95,yscale=.90,xshift=2.3mm,yshift=-.7mm]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,20); \draw[dashed,brick] (0,11)--(35,11); \draw[thick] plot[smooth] coordinates {(1,10) (5,6) (10,14) (16,6) (22,14) (28,6) (34,11)};
+\node[yshift=-7mm] at (13,16){Heating off};
+\node[anchor=east,yshift=-6.2mm] at (4,11){20$^\circ$};
+\node[yshift=-5mm] at (11,4){Heating on};
+\node[right,yshift=-4.7mm] at (35,0){Time};\end{scope}}
+\vspace{2mm}
 People have set levels too, and they work the same way. Body weight is a common one. After a diet, the body tends to drift back to the weight it is used to. When you push against a balancing loop with willpower alone, it pushes back, which is why a burst of effort works for a while and then fades. A change only lasts when the set level itself moves.
 \Rule{If you keep ending up back where you started, more willpower will not fix it. Find what keeps pulling you back and change that first.}
+\vspace{15mm}
 \Sec{06}{Delays}
 Most actions take time to show a result. The gap between doing something and seeing what it did is called a delay, and delays cause more bad decisions than almost anything else.
 
-A shower shows how. You turn the tap towards hot and nothing seems to happen, so you turn it further. A few seconds later the water is far too hot, because the first turn was already enough and the hot water only needed time to travel through the pipe.
+A shower shows how. You turn the tap towards hot and nothing seems to happen, so you turn it further. A few seconds later the water is far too hot, because the first turn was already enough and the hot water only
 \PairEnd
 
 \BookPage{4}{
-\fontsize{8.8}{12}\selectfont
+\fontsize{11.4}{14.2}\selectfont
+needed time to travel through the pipe.
 Life is full of slower versions of this, where the delay lasts months instead of seconds. When nothing seems to happen at first, people either push much too hard or give up just before the result arrives.
-\Sketch{\draw[->] (0,0)--(35,0) node[right]{Time}; \draw[->] (0,0)--(0,21); \draw[thick] (2,3)--(14,3)--(17,7)--(21,8)--(24,16)--(33,17); \draw[dashed,brick] (14,2)--(14,18); \node at (12,-4){Tap turned}; \node at (22,-4){Delay}; \node at (29,19){Water warms};}
+\par\vspace{0mm}\noindent\makebox[\linewidth][l]{\hspace{13.5mm}\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.33,yscale=1.8,xshift=33mm,yshift=0mm]\draw[->,line width=1.1pt] (3,2)--(31.5,2); \draw[->,line width=1.1pt] (3,2)--(3,15); \draw[line width=1.1pt] (2,2)--(7,2)--(7,15)--(33,15); \draw[dashed,thick] (1,2) .. controls (13,2) and (15,2) .. (19,3) .. controls (23,4) and (25,14) .. (30,15)--(34,15); \draw[dashed] (19,1)--(19,15); \draw[<->,brick,thick] (7,4)--(19,4);
+% In the source figure this label sits clearly above the raised tap level.
+\node at (12,17.5){Tap turned};
+\node at (13,6){Delay};
+\node at (28,5){Water warms};
+\node[right] at (27,3){Time};\end{scope}\end{tikzpicture}}\vspace{22mm}\vspace{3pt}
 \Rule{After you make a change, give it time to work. At first, judge yourself only on whether you kept doing it, not on the result.}
-\Sec{07}{Limits to Growth}
+\vspace{0mm}\Sec{07}{Limits to Growth}
 Nothing grows forever. Growth always depends on something that is in limited supply, and when that runs short, growth slows down and then stops, however hard you push.
-\Sketch{\draw[->] (0,0)--(35,0) node[right]{Time}; \draw[->] (0,0)--(0,19); \draw[thick] (2,2) .. controls (10,3) and (11,14) .. (21,16) .. controls (28,17) and (29,17) .. (34,17); \node at (16,-4){Time}; \node at (28,19){Limit};}
-A small business run by one owner is a clear case. At first the business grows as fast as the owner can work. Then the owner runs out of hours in the day, and the growth stops. The frustrating part is that the method that created the growth cannot remove the limit. Working longer hours got the business this far, but longer hours cannot take it further, because hours are now the thing in short supply. When your progress goes flat, it usually means you have reached a limit like this.
-\Rule{When your progress stops, doing more of the same will not help. Find out what you have run out of, and fix that.}
+\par
+\vspace{0mm}
+\noindent\makebox[\linewidth][c]{\hspace{6mm}\raisebox{-6mm}[38mm][2mm]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,xscale=1.00,yscale=1.30,every node/.style={font=\fontsize{8}{9}\selectfont}]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,19); \draw[thick] (2,2) .. controls (10,3) and (11,14) .. (21,16) .. controls (28,17) and (29,17) .. (34,17); \draw[dashed,brick] (0,16)--(35,16) node[right]{Limit};
+\node at (15,8){Growth};
+\node at (31,13){Stops};
+\node[right,yshift=14mm] at (35,0){Time};\end{tikzpicture}}}\vspace{0mm}
+A small business run by one owner is a clear case. At first the business grows as fast as the owner can work. Then the owner runs out of
 }
 \PairMid
+hours in the day, and the growth stops. The frustrating part is that the method that created the growth cannot remove the limit. Working longer hours got the business this far, but longer hours cannot take it further, because hours are now the thing in short supply. When your progress goes flat, it usually means you have reached a limit like this.
+\Rule{When your progress stops, doing more of the same will not help. Find out what you have run out of, and fix that.}
+\vspace{0mm}
 \Sec{08}{Bottlenecks}
 In any process with several steps, the slowest step decides how fast the whole process can go. That slowest step is called the bottleneck.
 
 Picture a restaurant kitchen where every meal passes through five steps. Four of the steps can handle forty meals an hour, but the grill can only cook fifteen. So the kitchen serves fifteen meals an hour, however fast the other steps work. Hiring a faster waiter changes nothing, because every meal still waits for the grill. Improving any step other than the bottleneck feels productive, but it is wasted work.
-\Sketch{\foreach \x/\h/\lab in {0/18/40,8/18/40,16/18/40,24/7/15,32/18/40}{\draw[thick] (\x,0) rectangle +(5,\h); \node at (\x+2.5,-3){\lab};}\node at (18,-7){Meals per hour}; \node at (26,11){Grill};}
+\par
+\noindent\makebox[\linewidth][c]{\raisebox{-62mm}[0pt][0pt]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[yscale=1.2]\foreach \x/\h/\lab in {0/18/40,8/18/40,16/7/15,24/18/40,32/18/40}{\draw[thick] (\x,0) rectangle +(5,\h);
+\node at (\x+2.5,\h+2){\lab};}\begin{scope}\clip (16,0) rectangle (21,7);\foreach \x in {16,17.2,18.4,19.6,20.8,22}{\draw[brick,line width=1.1pt] (\x,0)--(\x+7,7);}\end{scope}\draw[dashed] (0,7)--(37,7);
+\node at (18.5,-1){Grill};\end{scope}\end{tikzpicture}}}
 \PairEnd
 
 \BookPage{5}{
-\fontsize{8.7}{12}\selectfont
+\fontsize{12}{15}\selectfont
 \setlength{\parskip}{3.2pt}
 \Rule{Write down every step between you and what you want. Find the step where things get stuck, and fix only that one. After that, a different step will be the slowest, so check again.}
 \Sec{09}{Leverage Points}
 In every system there are a few places where a small change produces a large result. These are called leverage points, and they are rarely where most of the effort goes. Effort usually goes where the problem is visible, while the leverage sits further back, at whatever is causing the problem.
-\Sketch{\draw[thick] (0,0)--(32,0); \draw[thick] (15,0)--(18,5)--(21,0); \draw[thick] (5,0)--(5,6); \draw[->,brick,thick] (5,6)--(5,13); \draw[->,thick] (26,1)--(26,12); \node at (7,15){Small push}; \node at (25,15){Large result};}
+\vspace{0mm}\par\vspace{3pt}
+\noindent\makebox[\linewidth][c]{\raisebox{18mm}{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.18,yscale=.75]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,brick,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,11) rectangle (29,15); \begin{scope}\clip (24,11) rectangle (29,15);\foreach \x in {22,25,...,30}{\draw[brick] (\x,11)--(\x+4,15);}\end{scope}
+\node at (25,17){Large result};
+\node at (7,15){Small push};\end{scope}\end{tikzpicture}}}\vspace{3pt}\vspace{-12mm}
 Saving money is a good example. Deciding every evening to spend less takes effort every single day, and it often fails. Setting up one automatic transfer to a savings account on payday takes a few minutes, and after that it works every month without any further effort. That is what a good leverage point looks like: a change you make once that keeps working without you.
 \Rule{Before you put in daily effort, look for a change you can make once that will keep working on its own.}
 }
 \PairMid
 \Sec{10}{Systems Over Goals}
 A goal is the result you want. A system is what you actually do on an ordinary day. The two are easy to confuse, but only the system produces results.
-\Sketch{\draw[->] (0,0)--(34,0) node[right]{Routine}; \draw[->] (0,0)--(0,19); \draw[thick] (1,2)--(32,16); \draw[dashed,brick,thick] (1,2)--(32,3); \node at (23,18){The same goal}; \node at (26,7){Routine changed}; \node at (26,1){Routine unchanged};}
+\vspace{15mm}\Sketch{\begin{scope}[xscale=1.2,yscale=1.15]\draw[->] (0,0)--(34,0); \draw[->] (0,0)--(0,19); \draw[thick] (1,2)--(32,16); \draw[dashed,brick,thick] (1,16)--(32,16); \draw[dashed] (1,2)--(32,3);
+\node[xshift=-28mm] at (23,18){The same goal};
+\node[xshift=-28mm] at (26,11){Routine changed};
+\node[xshift=1mm] at (26,1){Routine unchanged};\end{scope}}
 Think of everyone who starts a diet. They all have the same goal, which is to lose weight. Some of them succeed and most of them do not, so the goal cannot be what makes the difference. The difference is in what each person actually eats and does on an ordinary day. Your current results are an honest readout of your current routine, and a bigger goal changes nothing until the routine changes with it.
 \Rule{For every goal, decide what you will do each day and at what time. Then focus on doing that, not on the goal.}
+\vspace{9mm}
 \Sec{11}{The Setup Produces the Behaviour}
-When someone behaves badly, people usually blame their character and call them lazy or careless. More often, the behaviour comes from the situation the person is in. If you put a different person into exactly the same job and situation, they will usually end up acting much like the person before them.
+When someone behaves badly, people usually blame their character and call them lazy or careless. More often, the behaviour comes
 \PairEnd
 
 \BookPage{6}{
-\fontsize{8.8}{12}\selectfont
+\fontsize{12.5}{15.7}\selectfont
+from the situation the person is in. If you put a different person into exactly the same job and situation, they will usually end up acting much like the person before them.
+\vspace{10mm}\SketchSmall{\begin{scope}[xscale=.82,yscale=1.9]\fill (1,12) circle (1.1); \draw[->,thick] (2.1,12)--(5,12); \draw[thick,fill=brick!12] (5,10) rectangle (9,14); \foreach \x in {5.5,6.5,7.5,8.5}{\draw[brick] (\x,10)--(\x+2,14);}
+\node[anchor=west] at (11,12){One step: done}; \fill (1,2) circle (1.1); \foreach \x in {4,8,12,16,20,24}{\draw[->,thick] (\x,2)--(\x+3,2);}\draw[dashed,thick] (29,0)--(33,0)--(33,4)--(29,4)--cycle;
+\node[anchor=west] at (35,2){Six steps: skipped};\end{scope}}
 The same is true for you. You tend to do whatever is easiest to start, and you skip whatever takes many steps. Willpower is one of the weakest tools you have. Your surroundings are one of the strongest, because they shape what you do all day without you noticing.
 \Rule{Make the things you want to do easy to start, and make the things you want to avoid hard to reach.}
+\vspace{0mm}
 \Sec{12}{Fixes That Fail}
 Some fixes make a problem go away for now and make it worse later.
 
@@ -144,36 +248,70 @@ Picture someone who runs short of money at the end of the month and covers the g
 }
 \PairMid
 The warning sign is simple: you need the fix more often, or in bigger amounts, than you did before.
-\SketchSmall{\draw[->] (0,0)--(31,0) node[right]{Time}; \draw[->] (0,0)--(0,17); \draw[thick] (2,2)..controls (9,3) and (11,8)..(16,8)..controls (22,8) and (23,14)..(29,15); \draw[dashed,brick] (0,6)--(31,6); \node at (18,18){The gap grows};}
+\vspace{6mm}\par\vspace{1pt}\noindent\makebox[\linewidth][l]{\hspace{43pt}\begin{tikzpicture}[x=1.3mm,y=1.3mm,every node/.style={font=\fontsize{7}{8}\selectfont}]\begin{scope}[xscale=1.54,yscale=1.3,xshift=1mm,yshift=-1mm]\draw[->] (0,0)--(31,0); \draw[->] (0,0)--(0,17); \draw[thick] (1,2)--(5,2)--(5,5)--(8,2)--(11,2)--(11,8)--(14,2)--(17,2)--(17,11)--(20,2)--(23,2)--(23,14)--(26,2)--(30,2); \begin{scope}\clip (5,2)--(5,5)--(8,2)--cycle (11,2)--(11,8)--(14,2)--cycle (17,2)--(17,11)--(20,2)--cycle (23,2)--(23,14)--(26,2)--cycle;\foreach \x in {3,5,...,27}{\draw[brick] (\x,1)--(\x+5,9);}\end{scope} \draw[dashed,brick] (0,3)--(31,16);
+\node at (5.5,18){The gap grows};
+\node[right] at (23,0){Months};\end{scope}\end{tikzpicture}}\par\vspace{1pt}
 \Rule{Before you use a quick fix, ask whether it will make the problem worse later. If you need the same fix more and more often, the fix has become the problem.}
+\vspace{0mm}
 \Sec{13}{Slack}
 A system that runs at full capacity has no room to absorb a surprise. Spare capacity that you keep on purpose is called slack.
-\SketchSmall{\draw[thick] (0,0) rectangle +(10,25); \draw[thick] (16,0) rectangle +(10,25); \draw[fill=brick!25] (16,0) rectangle +(10,8); \draw[dashed] (0,9)--(10,9); \draw[dashed] (16,9)--(26,9); \node at (5,-4){No slack}; \node at (21,-4){Slack}; \node at (5,29){Schedule};}
-A schedule with every hour filled shows the problem. It works on a day when nothing goes wrong, but one late train throws off everything that comes after it. Slack looks like waste on a normal day, but it is what keeps things standing on a bad one. Savings and free time are both slack, and people cut them first, because nothing breaks right away when they do.
-\Rule{Leave some of your money and some of your time unplanned on purpose, so one surprise does not knock everything over.}
+\vspace{8.5mm}\SketchSmall{\begin{scope}[xscale=1.2,yscale=.75]\draw[thick] (0,0) rectangle +(10,25); \draw[thick] (16,0) rectangle +(10,25); \draw[thick] (16,9) rectangle +(10,16); \begin{scope}\clip (0,0) rectangle (10,25);\foreach \x in {-25,-22.5,...,15}{\draw[ink,line width=.25pt] (\x,0)--(\x+25,25);}\end{scope}\begin{scope}\clip (16,0) rectangle (26,25);\foreach \x in {-9,-6.5,...,26}{\draw[ink,line width=.25pt] (\x,0)--(\x+25,25);}\end{scope}\begin{scope}\clip (16,9) rectangle (26,25);\foreach \x in {11,13.5,...,31}{\draw[brick,line width=.3pt] (\x,9)--(\x+16,25);\draw[brick,line width=.3pt] (\x,25)--(\x+16,9);}\end{scope}\draw[dashed,brick,thick] (0,27) rectangle +(10,7);\begin{scope}\clip (0,27) rectangle (10,34);\foreach \x in {-5,-2.5,...,15}{\draw[brick] (\x,27)--(\x+7,34);\draw[brick] (\x,34)--(\x+7,27);}\end{scope}
+\node at (5,30){Surprise};
+\node at (5,-4){No slack};
+\node at (21,-4){Slack};\end{scope}}\vspace{1mm}
+A schedule with every hour filled shows the problem. It works on a day when nothing goes wrong, but one late train throws off everything that comes after it. Slack looks like waste on a normal day, but it is what keeps things standing on a bad one. Savings and free time are both slack, and people cut
 \PairEnd
 
 \BookPage{7}{
-\fontsize{8.7}{12}\selectfont
+\fontsize{12}{15}\selectfont
 \setlength{\parskip}{3.2pt}
+them first, because nothing breaks right away when they do.
+\Rule{Leave some of your money and some of your time unplanned on purpose, so one surprise does not knock everything over.}
 \Sec{14}{Worked Case: The Pay Rise That Changes Nothing}
 Tom earns \$3,000 a month and saves nothing. He gets a pay rise to \$3,600 and expects to save the extra \$600 every month. A year later, he still saves nothing.
-\Sketch{\draw[->] (0,0)--(35,0) node[right]{Time}; \draw[->] (0,0)--(0,21); \draw[thick] (2,5)--(14,5)--(14,16)--(32,16); \draw[dashed,brick,thick] (14,5)--(32,6); \node at (8,8){Income}; \node at (24,19){Spending}; \node at (7,-4){Pay rise}; \node at (27,-4){A year later}; \node at (-3,5){\$3,000}; \node at (-3,16){\$3,600};}
+\vspace{25mm}\Sketch{\begin{scope}[xscale=1.33,yscale=1.08]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,21); \draw[thick] (2,5)--(14,5)--(14,16)--(32,16); \draw[dashed,brick,thick] (2,5) .. controls (9,5) and (12,5) .. (14,6) .. controls (21,8) and (26,14) .. (32,16);
+\node[xshift=14mm,yshift=22mm,font=\itshape] at (8,8){Income};
+\node[xshift=-1mm] at (-3,16){\$3,600};
+\node[xshift=10mm,yshift=-21mm,font=\itshape] at (24,19){Spending};
+\node[xshift=-1mm,yshift=4mm] at (-3,5){\$3,000};
+\node[xshift=5mm,yshift=0mm,font=\itshape] at (7,-4){Pay rise};
+\node[xshift=3mm,yshift=0mm,font=\itshape] at (27,-4){A year later};\end{scope}}\vspace{-6mm}
 Looking at it as a system makes the reason clear. The event is an empty bank account at the end of the month. The pattern is that his account is empty every month, whatever he earns. The structure underneath is a balancing loop: his spending slowly rises until it matches his income. Each new expense seemed affordable at the time he chose it, so the extra \$600 was spent before he noticed it was gone.
 }
 \PairMid
 Earning more does not touch this loop. The leverage point is the order in which his money moves. If the \$600 goes into a savings account automatically on payday, before he can spend it, his spending settles around what is left.
-\Sec{15}{Worked Case: Busy All Day and Nothing Finished}
+\vspace{22mm}\Sec{15}{Worked Case: Busy All Day and Nothing Finished}\vspace{12mm}
 Anna is a designer who works nine hours a day, yet ends every week with a long list of half-finished projects. She decides she needs to work longer hours.
 
 Each of her projects goes through four steps: taking the brief, designing, getting the client's approval, and making the final files. Her own steps take about a day each. Getting approval from the client takes about a week. While she waits, she starts another project, so the number of open projects keeps growing, and all of them are stuck at the same step.
-\Sketch{\foreach \y/\txt/\d in {18/Brief/a day,12/Design/a day,6/Approval/a week,0/Final files/a day}{\draw[->,thick] (0,\y)--(31,\y); \node[anchor=west] at (1,\y+1){\txt}; \node[anchor=west] at (34,\y+1){\d};} \draw[brick,thick] (29,5)--(29,9);}
-Approval is the bottleneck, and extra hours of design only make the pile in front of it bigger. The useful change is at the approval step itself: she books the approval call on the day a project starts, and takes on no new project while three are waiting.
+\vspace{13mm}
+\Sketch{\begin{scope}[xscale=1.32,yscale=1.0]\draw[->,thick] (16,16)--(16,14) (16,10)--(16,8) (16,4)--(16,2);
+\node[anchor=west] at (0,18){Brief}; \draw[thick] (14,16)--(18,16)--(18,20)--(14,20)--cycle;
+\node[anchor=west] at (21,18){a day};
+\node[anchor=west] at (0,12){Design}; \draw[thick] (14,10)--(18,10)--(18,14)--(14,14)--cycle;
+\node[anchor=west] at (21,12){a day};
+\node[anchor=west] at (0,6){Approval}; \draw[thick,brick,fill=brick!15] (14,4)--(29,4)--(29,8)--(14,8)--cycle; \foreach \x in {15,19,23,27}{\draw[brick] (\x,4)--(\x+4,8);}
+\node[anchor=west] at (31,6){a week};
+\node[anchor=west] at (0,0){Final files}; \draw[thick] (14,-2)--(18,-2)--(18,2)--(14,2)--cycle;
+\node[anchor=west] at (21,0){a day};\end{scope}}
+Approval is the bottleneck, and extra hours of design only make the pile in front of it bigger. The useful change is at the approval step itself: she books the approval call on the day
 \PairEnd
 
 \BookPage{8}{
-\Sec{16}{How to Draw a System on One Page}
+\fontsize{12}{15}a project starts, and takes on no new project while three are waiting.
+\vspace{0mm}
+\Sec{16}{How to Draw a\\System on One Page}
 Most systems have too many connections to keep in your head at once. Drawing one on a single sheet of paper makes the connections easy to see.
+\vspace{12mm}
+\Sketch{\begin{scope}[xscale=1.35,yscale=1.50,yshift=6.5mm,every node/.style={font=\itshape\fontsize{11}{12}\selectfont}]
+\node (inc) at (-3,14){Salary};
+\node (rent) at (24.3,14){Rent};
+\node[draw,circle] (s) at (12,8){Savings};
+\node (food) at (25,8){Eating out};
+\node (side) at (-1.5,2){Side work};
+\node (debt) at (26,2){Card debt}; \draw[->] (inc)--(s); \draw[->] (side)--(s); \draw[->] (s)--(rent); \draw[->] (s)--(food); \draw[->] (s)--(debt); \draw[->,brick,dashed] (debt) to[bend right] (s);
+\node[brick,font=\itshape\fontsize{11}{12}\selectfont] at (25,-3.6){a loop};\end{scope}}
+\vspace{1mm}
 \begin{enumerate}[leftmargin=4mm,itemsep=2.2pt,topsep=3pt,label=\color{brick}\arabic*.]
 \item In the middle of the page, write the amount you want to change, such as your savings.
 \item On the left, write everything that adds to it. On the right, write everything that takes away from it.
@@ -181,12 +319,18 @@ Most systems have too many connections to keep in your head at once. Drawing one
 \item Follow the arrows and mark any path that comes back to where it started. Those are your loops.
 \item Circle the item with the most arrows leaving it. That is where to start.
 \end{enumerate}
-\Sketch{\node[draw,circle] (s) at (12,8){Savings}; \node[draw] (inc) at (0,14){Salary}; \node[draw] (side) at (0,2){Side work}; \node[draw] (rent) at (25,14){Rent}; \node[draw] (food) at (25,2){Eating out}; \node[draw] (debt) at (12,-2){Card debt}; \draw[->] (inc)--(s); \draw[->] (side)--(s); \draw[->] (s)--(rent); \draw[->] (s)--(food); \draw[->,brick] (food) to[bend right] (s); \draw[->] (debt)--(s);}
+
 }
 \PairMid
-\Sec{17}{Four Places to Push, from Weakest to Strongest}
+\vspace{5mm}\par\vspace{2pt}
+\noindent{\fontsize{18}{22}\selectfont\color{brick}\itshape\mdseries 17\quad}{{\fontsize{18}{22}\selectfont\mdseries\addfontfeatures{LetterSpace=1.8}\textsc{Four Places to Push,\\[6pt]From Weakest to\\[6pt]Strongest}}}\par\vspace{2pt}\vspace{1.7mm}
 Not every change to a system is worth the same. These four kinds of change are listed from the weakest to the strongest.
-\Sketch{\draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16); \node[anchor=west] at (2,2){Amounts}; \node[anchor=west] at (9,6){Habits}; \node[anchor=west] at (16,10){Rules}; \node[anchor=west] at (23,14){The aim};}
+\vspace{1.5mm}
+\Sketch{\begin{scope}[xscale=1.38,yscale=1.3,yshift=-1.8mm]\fill[brick!18] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \begin{scope}\clip (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \foreach \x in {-20,-18,...,40}{\draw[brick] (\x,0)--(\x+16,16);}\end{scope} \draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16);
+\node[anchor=west] at (23,14){The aim};
+\node[anchor=west] at (16,10){Rules};
+\node[anchor=west] at (9,6){Habits};
+\node[anchor=west] at (2,2){Amounts};\end{scope}}
 \textbf{Amounts.} Doing a little more or a little less of something. This is where most effort goes, and the system usually absorbs it.
 
 \textbf{Habits.} What you do every day without deciding. A habit changes a flow for good, so the level keeps moving even after you stop paying attention.
