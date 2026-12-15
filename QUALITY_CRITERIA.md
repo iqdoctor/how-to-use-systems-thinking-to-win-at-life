@@ -56,7 +56,7 @@ Every gate must pass on all eight pages. A strong result on one dimension cannot
 
 ## Current audit (2026-12-15)
 
-This snapshot describes the current release artifacts in `output/pdf/en.pdf` and `output/pdf/ru.pdf`. Both artifacts match fresh Tectonic 0.17.0 cached builds from the current `en.tex` and `ru.tex` in extracted text and raster output (8/8 pages each). The RU artifact is the iteration-7 candidate; the EN artifact is unchanged from the approved release. The evidence below distinguishes the user's release waiver from the standing strict gates.
+This snapshot describes the current release artifacts in `output/pdf/en.pdf` and `output/pdf/ru.pdf`. Both artifacts match fresh Tectonic 0.17.0 cached builds from the current `en.tex` and `ru.tex` in extracted text and raster output (8/8 pages each). The RU artifact is the iteration-7 candidate; the EN PDF was unchanged during this iteration-7 RU refresh and is the current iteration-4 candidate. This publication replaces the prior iteration-1 release artifacts. The evidence below distinguishes the user's release waiver from the standing strict gates.
 
 **Temporary release-only waiver (2026-12-15):** The user authorized an 82/100 overall and per-page visual-score threshold for this publication and approved publishing both PDFs as-is. The standing criteria remain ≥90/100 overall and ≥85/100 on every page. The waiver applies only to this release; it does not change those criteria or certify any unresolved strict gate.
 
