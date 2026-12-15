@@ -98,7 +98,7 @@ spent on the structure stops the event from coming back.
 \Sec{02}{What a System Is}
 A system is a set of parts that affect each other and work together towards a purpose. A pile of sand has parts too, but the grains do nothing to each other, so it is only a heap. In a system, each part changes what the other parts do.
 
-\vspace{5.5mm}
+\vspace{10mm}
 \Sketch{\begin{scope}[xscale=1.15]\foreach \x/\y in {0/0,2/0,4/0,6/0,8/0,1/2,3/2,5/2,7/2,2/4,4/4,6/4,3/6,5/6,4/8}{\draw[thick] (\x,\y) circle (.8);} \begin{scope}[xshift=23.8mm]
 \node at (5,16){Purpose};\end{scope}
 \node at (4,-3){A heap}; \begin{scope}[xshift=23.8mm]\foreach \x/\y in {5/10,0/5,10/5,5/5,2.5/0,7.5/0}{\draw[thick] (\x,\y) circle (1.2);} \draw[brick,thick] (5,10)--(0,5)--(2.5,0)--(5,5)--(7.5,0)--(10,5)--(5,10); \draw[brick,thick] (0,5)--(5,5)--(10,5) (5,10)--(5,5) (5,5)--(2.5,0) (5,5)--(7.5,0); \draw[->,brick,thick] (5,10)--(5,14);
@@ -156,7 +156,7 @@ A thermostat keeps a room at the same temperature. When the room gets colder tha
 that keeps pulling something back to a set level.
 \vspace{4mm}
 \Sketch{\begin{scope}[xscale=.95,yscale=.90,xshift=2.3mm,yshift=-.7mm]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,20); \draw[dashed,brick] (0,11)--(35,11); \draw[thick] plot[smooth] coordinates {(1,10) (5,6) (10,14) (16,6) (22,14) (28,6) (34,11)};
-\node[yshift=-7mm] at (13,16){Heating off};
+\node[yshift=-2mm] at (13,16){Heating off};
 \node[anchor=east,yshift=-6.2mm] at (4,11){20$^\circ$};
 \node[yshift=-5mm] at (11,4){Heating on};
 \node[right,yshift=-4.7mm] at (35,0){Time};\end{scope}}
@@ -185,10 +185,10 @@ Life is full of slower versions of this, where the delay lasts months instead of
 Nothing grows forever. Growth always depends on something that is in limited supply, and when that runs short, growth slows down and then stops, however hard you push.
 \par
 \vspace{0mm}
-\noindent\makebox[\linewidth][c]{\hspace{6mm}\raisebox{-6mm}[38mm][2mm]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,xscale=1.00,yscale=1.30,every node/.style={font=\fontsize{8}{9}\selectfont}]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,19); \draw[thick] (2,2) .. controls (10,3) and (11,14) .. (21,16) .. controls (28,17) and (29,17) .. (34,17); \draw[dashed,brick] (0,16)--(35,16) node[right]{Limit};
+\noindent\makebox[\linewidth][c]{\hspace{6mm}\raisebox{-6mm}[38mm][2mm]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,xscale=1.00,yscale=1.10,every node/.style={font=\fontsize{8}{9}\selectfont}]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,19); \draw[thick] (2,2) .. controls (10,3) and (11,14) .. (21,16) .. controls (28,17) and (29,17) .. (34,17); \draw[dashed,brick] (0,16)--(35,16) node[right]{Limit};
 \node at (15,8){Growth};
 \node at (31,13){Stops};
-\node[right,yshift=14mm] at (35,0){Time};\end{tikzpicture}}}\vspace{0mm}
+\node[right,yshift=14mm] at (35,0){Time};\end{tikzpicture}}}\vspace{4.5mm}
 A small business run by one owner is a clear case. At first the business grows as fast as the owner can work. Then the owner runs out of
 }
 \PairMid
@@ -212,8 +212,8 @@ Picture a restaurant kitchen where every meal passes through five steps. Four of
 \Sec{09}{Leverage Points}
 In every system there are a few places where a small change produces a large result. These are called leverage points, and they are rarely where most of the effort goes. Effort usually goes where the problem is visible, while the leverage sits further back, at whatever is causing the problem.
 \vspace{0mm}\par\vspace{3pt}
-\noindent\makebox[\linewidth][c]{\raisebox{18mm}{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.18,yscale=.75]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,brick,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,11) rectangle (29,15); \begin{scope}\clip (24,11) rectangle (29,15);\foreach \x in {22,25,...,30}{\draw[brick] (\x,11)--(\x+4,15);}\end{scope}
-\node at (25,17){Large result};
+\noindent\makebox[\linewidth][c]{\raisebox{18mm}{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.18,yscale=.75]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,brick,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle; \begin{scope}\clip (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle;\foreach \x in {22,25,...,30}{\draw[brick] (\x,5)--(\x+4,9);}\end{scope}
+\node at (27,13){Large result};
 \node at (7,15){Small push};\end{scope}\end{tikzpicture}}}\vspace{3pt}\vspace{-12mm}
 Saving money is a good example. Deciding every evening to spend less takes effort every single day, and it often fails. Setting up one automatic transfer to a savings account on payday takes a few minutes, and after that it works every month without any further effort. That is what a good leverage point looks like: a change you make once that keeps working without you.
 \Rule{Before you put in daily effort, look for a change you can make once that will keep working on its own.}
