@@ -51,14 +51,14 @@
 \thispagestyle{empty}
 \begin{center}
 \vspace*{-10mm}\rule{0.78\textwidth}{0.35pt}\\[4mm]
-{\scalebox{1.05}[.88]{\fontsize{48}{51}\selectfont How to Use}}\\[7mm]
+{\scalebox{1.05}[.86]{\fontsize{48}{51}\selectfont How to Use}}\\[7mm]
 {\scalebox{0.82}[1.15]{\fontsize{50}{53}\selectfont\itshape\color{brick} Systems Thinking}}\\[1mm]
 {\scalebox{1.1}[1]{\fontsize{46}{49}\selectfont to Win at Life}}\\[1mm]
 \rule{0.78\textwidth}{0.35pt}
 \end{center}
 \vspace{0mm}
 \PairStart
-\fontsize{15}{20.5}\selectfont
+\fontsize{14.4}{20.5}\selectfont
 
 \noindent\hangindent=20mm\hangafter=-4\llap{\hspace{1.8mm}\raisebox{7pt}{\scalebox{1.15}[.65]{\fontsize{64}{66}\selectfont M}}\hspace{2mm}}ost problems in life are not new problems. They are old problems that keep coming back. You fix something, it goes away for a while, and then it returns in the same form as before. The natural reaction is to try harder each time, and each time the result is the same.
 
@@ -68,30 +68,30 @@ When a problem keeps coming back, something keeps producing it. Systems thinking
 The first thing you notice about any problem is the moment it goes wrong. That moment is called an event. Because an event looks like a
 \CoverPairMid
 one-off, most people deal with it and move on.
-\vspace{9mm}
-\Sketch{\begin{scope}[xscale=.84,yscale=1.4]
+\vspace{0mm}
+\Sketch{\begin{scope}[xscale=1.22,yscale=1.4,yshift=-2.5mm]
 % A clear event tip sits above the waterline; the pattern is single-hatched, while the deeper structure is crosshatched.
-\begin{scope}\clip (6,10)--(26,10)--(32,0)--(24,-7)--(8,-7)--(0,0)--cycle;
-\foreach \x in {-15,-10,...,35}{\draw[brick] (\x,-7)--(\x+22,10);}
+\begin{scope}[xshift=5.7mm]\clip (6,13)--(26,13)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--(0,0)--cycle;
+\foreach \x in {-15,-10,...,20}{\draw[brick] (\x,-7)--(\x+22,13);}
 \end{scope}
-\begin{scope}\clip (0,0)--(32,0)--(24,-7)--(8,-7)--cycle;
-\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x+14,0);}
-\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x-14,0);}
+\begin{scope}[xshift=5.7mm]\clip (0,0)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--cycle;
+\foreach \x in {-10,-6,...,28}{\draw[brick] (\x,-7)--(\x+14,0);}
+\foreach \x in {-10,-6,...,28}{\draw[brick] (\x,-7)--(\x-14,0);}
 \end{scope}
-\draw[thick] (16,24)--(26,10)--(32,0)--(24,-7)--(8,-7)--(0,0)--(6,10)--cycle;
-\draw[thick] (6,10)--(26,10); \draw[thick] (0,0)--(32,0);
-\draw[thin] (-4,10)--(-1,10) (32,10)--(35,10) (-3,8)--(-1,8) (32,8)--(35,8);
+\draw[thick] (16,20)--(26,13)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--(0,0)--(6,13)--cycle;
+\draw[thick] (6,13)--(26,13); \draw[thick,xshift=5.7mm] (0,0)--(32,0);
+\draw[thin] (-4,13)--(-1,13) (32,13)--(35,13) (-3,11)--(-1,11) (32,11)--(35,11);
 \draw[thin] (25,18)--(36,20);
 
 \node[anchor=west] at (37,19){Event};
-\node[fill=white,inner sep=1pt] at (16,5){Pattern};
-\node[fill=white,inner sep=1pt] at (16,-3.5){Structure};\end{scope}}
+\begin{scope}[xshift=5.7mm]\node[fill=white,inner sep=1pt] at (16,5){Pattern};
+\node[fill=white,inner sep=1pt] at (16,-3.5){Structure};\end{scope}\end{scope}}
 \vspace{0mm}
 Picture someone who runs out of money a few days before every payday. Running out once is an event. Running out every month is a pattern. Under the pattern there is a structure: the habits and arrangements that make the pattern happen. Here, the structure might be that all the money sits in one account and gets spent as it comes in. Most people put their effort into the event, where effort changes the least. The same effort
 \PairEnd
 
 \BookPage{2}{
-\fontsize{12.5}{15}\selectfont
+\fontsize{12.4}{15.4}\selectfont
 spent on the structure stops the event from coming back.
 \vspace{-2mm}\Rule{When the same problem happens twice, stop just fixing it. Look at what happened right before it both times. That is usually where the cause is.}
 \vspace{0mm}
@@ -138,7 +138,7 @@ Many of the things you care about are stocks, and savings are the clearest examp
 \PairEnd
 
 \BookPage{3}{
-\fontsize{11.4}{14.7}\selectfont
+\fontsize{11.4}{15.4}\selectfont
 \Sec{04}{Reinforcing Loops}
 Some things grow because of their own size. Savings earn interest, the interest is added to the savings, and the next year the larger amount earns even more interest. This is a reinforcing loop: the more there is of something, the faster it grows.
 \vspace{15mm}\Sketch{\begin{scope}[xscale=1.45,yscale=1.35,yshift=-2mm,>=stealth]\draw[->,brick,line width=1.2pt] (0,0) .. controls (0,5) and (2,9) .. (5,10); \draw[->,brick,line width=1.2pt] (10,10) .. controls (14,7) and (14,3) .. (14,0); \draw[->,brick,line width=1.2pt] (12,0) .. controls (8,-3) and (4,-3) .. (1,0);
@@ -206,15 +206,15 @@ Picture a restaurant kitchen where every meal passes through five steps. Four of
 \PairEnd
 
 \BookPage{5}{
-\fontsize{12}{15}\selectfont
+\fontsize{11.9}{15.2}\selectfont
 \setlength{\parskip}{3.2pt}
 \Rule{Write down every step between you and what you want. Find the step where things get stuck, and fix only that one. After that, a different step will be the slowest, so check again.}
 \Sec{09}{Leverage Points}
 In every system there are a few places where a small change produces a large result. These are called leverage points, and they are rarely where most of the effort goes. Effort usually goes where the problem is visible, while the leverage sits further back, at whatever is causing the problem.
 \vspace{0mm}\par\vspace{3pt}
-\noindent\makebox[\linewidth][c]{\raisebox{18mm}{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.18,yscale=.75]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,brick,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle; \begin{scope}\clip (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle;\foreach \x in {22,25,...,30}{\draw[brick] (\x,5)--(\x+4,9);}\end{scope}
-\node at (27,13){Large result};
-\node at (7,15){Small push};\end{scope}\end{tikzpicture}}}\vspace{3pt}\vspace{-12mm}
+\noindent\makebox[\linewidth][c]{\raisebox{-47.5mm}[0pt][0pt]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.30,yscale=.96]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle; \begin{scope}\clip (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle;\foreach \x in {22,25,...,30}{\draw[brick] (\x,5)--(\x+4,9);}\end{scope}
+\node at (27,15.7){Large result};
+\node at (7,11.85){Small push};\end{scope}\end{tikzpicture}}}\vspace{3pt}\vspace{45mm}
 Saving money is a good example. Deciding every evening to spend less takes effort every single day, and it often fails. Setting up one automatic transfer to a savings account on payday takes a few minutes, and after that it works every month without any further effort. That is what a good leverage point looks like: a change you make once that keeps working without you.
 \Rule{Before you put in daily effort, look for a change you can make once that will keep working on its own.}
 }
@@ -227,8 +227,8 @@ A goal is the result you want. A system is what you actually do on an ordinary d
 \node[xshift=1mm] at (26,1){Routine unchanged};\end{scope}}
 Think of everyone who starts a diet. They all have the same goal, which is to lose weight. Some of them succeed and most of them do not, so the goal cannot be what makes the difference. The difference is in what each person actually eats and does on an ordinary day. Your current results are an honest readout of your current routine, and a bigger goal changes nothing until the routine changes with it.
 \Rule{For every goal, decide what you will do each day and at what time. Then focus on doing that, not on the goal.}
-\vspace{9mm}
-\Sec{11}{The Setup Produces the Behaviour}
+\vspace{9.7mm}
+{\par\vspace{2pt}{\fontsize{15.5}{17}\selectfont\color{brick}\itshape 11\quad}{\fontsize{18.2}{26.5}\selectfont\mdseries\addfontfeatures{LetterSpace=1.8}\textsc{The Setup Produces\\the Behaviour}\addfontfeatures{LetterSpace=0}}\par\vspace{18pt}}
 When someone behaves badly, people usually blame their character and call them lazy or careless. More often, the behaviour comes
 \PairEnd
 
@@ -285,15 +285,15 @@ Anna is a designer who works nine hours a day, yet ends every week with a long l
 
 Each of her projects goes through four steps: taking the brief, designing, getting the client's approval, and making the final files. Her own steps take about a day each. Getting approval from the client takes about a week. While she waits, she starts another project, so the number of open projects keeps growing, and all of them are stuck at the same step.
 \vspace{13mm}
-\Sketch{\begin{scope}[xscale=1.32,yscale=1.0]\draw[->,thick] (16,16)--(16,14) (16,10)--(16,8) (16,4)--(16,2);
+\Sketch{\begin{scope}[xscale=1.15,yscale=1.0,xshift=3.7mm]\draw[->,thick] (16,16)--(16,14) (16,10)--(16,8) (16,4)--(16,2);
 \node[anchor=west] at (0,18){Brief}; \draw[thick] (14,16)--(18,16)--(18,20)--(14,20)--cycle;
 \node[anchor=west] at (21,18){a day};
 \node[anchor=west] at (0,12){Design}; \draw[thick] (14,10)--(18,10)--(18,14)--(14,14)--cycle;
 \node[anchor=west] at (21,12){a day};
-\node[anchor=west] at (0,6){Approval}; \draw[thick,brick,fill=brick!15] (14,4)--(29,4)--(29,8)--(14,8)--cycle; \foreach \x in {15,19,23,27}{\draw[brick] (\x,4)--(\x+4,8);}
-\node[anchor=west] at (31,6){a week};
+\node[anchor=west] at (0,6){Approval}; \draw[thick,brick,fill=brick!15] (14,4)--(40,4)--(40,8)--(14,8)--cycle; \begin{scope}\clip (14,4) rectangle (40,8); \foreach \x in {15,19,...,39}{\draw[brick] (\x,4)--(\x+4,8);}\end{scope}
+\node[fill=white,inner sep=1pt] at (27,6){a week};
 \node[anchor=west] at (0,0){Final files}; \draw[thick] (14,-2)--(18,-2)--(18,2)--(14,2)--cycle;
-\node[anchor=west] at (21,0){a day};\end{scope}}
+\node[anchor=west] at (21,0){a day};\end{scope}\pgfresetboundingbox\path[use as bounding box] (0,-2) rectangle (59,22);}
 Approval is the bottleneck, and extra hours of design only make the pile in front of it bigger. The useful change is at the approval step itself: she books the approval call on the day
 \PairEnd
 
@@ -302,8 +302,8 @@ Approval is the bottleneck, and extra hours of design only make the pile in fron
 \vspace{0mm}
 \Sec{16}{How to Draw a\\System on One Page}
 Most systems have too many connections to keep in your head at once. Drawing one on a single sheet of paper makes the connections easy to see.
-\vspace{12mm}
-\Sketch{\begin{scope}[xscale=1.35,yscale=1.50,yshift=6.5mm,every node/.style={font=\itshape\fontsize{11}{12}\selectfont}]
+\vspace{34.75mm}
+\Sketch{\begin{scope}[xscale=1.35,yscale=1.32,every node/.style={font=\itshape\fontsize{11}{12}\selectfont}]
 \node (inc) at (-3,14){Salary};
 \node (rent) at (24.3,14){Rent};
 \node[draw,circle] (s) at (12,8){Savings};
@@ -325,8 +325,8 @@ Most systems have too many connections to keep in your head at once. Drawing one
 \vspace{5mm}\par\vspace{2pt}
 \noindent{\fontsize{18}{22}\selectfont\color{brick}\itshape\mdseries 17\quad}{{\fontsize{18}{22}\selectfont\mdseries\addfontfeatures{LetterSpace=1.8}\textsc{Four Places to Push,\\[6pt]From Weakest to\\[6pt]Strongest}}}\par\vspace{2pt}\vspace{1.7mm}
 Not every change to a system is worth the same. These four kinds of change are listed from the weakest to the strongest.
-\vspace{1.5mm}
-\Sketch{\begin{scope}[xscale=1.38,yscale=1.3,yshift=-1.8mm]\fill[brick!18] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \begin{scope}\clip (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \foreach \xa/\ya/\xb/\yb in {0/14/2/16,0/12/4/16,0/10/6/16,0/8/8/16,0/6/10/16,0/4/12/16,0/2/14/16,0/0/16/16,2/0/18/16,4/0/20/16,6/0/22/16,8/0/24/16,10/0/26/16,12/0/28/16,14/0/28/14,16/0/28/12,18/0/28/10,20/0/28/8,22/0/28/6,24/0/28/4,26/0/28/2}{\draw[brick] (\xa,\ya)--(\xb,\yb);}\end{scope} \draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16);
+\vspace{5.9mm}
+\Sketch{\begin{scope}[xscale=1.38,yscale=1.10]\fill[brick!18] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \begin{scope}\clip (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \foreach \xa/\ya/\xb/\yb in {0/14/2/16,0/12/4/16,0/10/6/16,0/8/8/16,0/6/10/16,0/4/12/16,0/2/14/16,0/0/16/16,2/0/18/16,4/0/20/16,6/0/22/16,8/0/24/16,10/0/26/16,12/0/28/16,14/0/28/14,16/0/28/12,18/0/28/10,20/0/28/8,22/0/28/6,24/0/28/4,26/0/28/2}{\draw[brick] (\xa,\ya)--(\xb,\yb);}\end{scope} \draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16);
 \node[anchor=west] at (23,14){The aim};
 \node[anchor=west] at (16,10){Rules};
 \node[anchor=west] at (9,6){Habits};
