@@ -4,16 +4,16 @@ _Updated 2026-12-16 · Codex_
 
 ## Release
 
-- Published the EN iteration-27 and RU iteration-23 PDFs with their matching TeX sources under the user's explicit as-is instruction.
-- Fresh Tectonic 0.17.0 cached builds match the selected candidates in extracted text and 2× raster output on 8/8 pages. Both PDFs are 8 pages at 4:5.
-- This is an exception release, not a strict-fidelity pass. EN P1 scored 78, below the earlier 82/page waiver target; the user explicitly instructed publication as-is after disclosure. See `QUALITY_CRITERIA.md` for the audit and hashes.
+- Prepared the EN iteration-38 and RU iteration-33 PDFs for the user's explicit as-is publication request; strict G006 acceptance remains open.
+- Fresh Tectonic 0.17.0 builds of the current TeX sources match the selected candidates in extracted text and 2× raster output on 8/8 pages each. Both PDFs are 8 pages at 4:5.
+- Independent scores: EN38 89, 91, 90, 89, 90, 89, 90, 90 (mean 89.75); RU33 89, 89, 89, 89, 90, 89, 90, 90 (mean 89.375). All pages are ≥85, but both means are below the strict 90 target. Review found no critical mismatch, clipping, or overlap; EN P6 geometry measures within tolerance. RU P3 density is −15.17%, narrowly outside the ±15% target.
+- This is an as-is exception, not a strict-fidelity pass. Candidate hashes, gate limits, and source-relative density results are recorded in `QUALITY_CRITERIA.md`.
 
 ## Strict fidelity work remaining
 
-- [ ] Resolve EN P1 iceberg hatch and layer/waterline geometry; rerun the independent visual review.
-- [ ] Complete source-aligned major-region geometry checks across all pages and both editions.
+- [ ] Complete source-aligned geometry checks across all pages; EN P6 has passed its measured diagram-box tolerance, but full coverage remains open.
 - [ ] Complete per-page typography/line-pitch/heading-scale checks and the full Russian text/order audit.
-- [ ] Meet the standing visual thresholds: at least 90/100 overall and 85/100 on every page, with no critical mismatch.
+- [ ] Resolve the RU P3 page-density miss and meet the standing visual thresholds: at least 90/100 overall and 85/100 on every page, with no critical mismatch.
 
 ## Decisions
 
@@ -23,8 +23,8 @@ _Updated 2026-12-16 · Codex_
 
 ## Last change
 
-Published EN iteration 27 and RU iteration 23. The RU P8 network/stairs geometry was repaired; the EN P5 overlap was cleared. The EN P1 iceberg still has a visible hatch/layer mismatch and scored 78, so the strict objective remains open.
+Prepared EN iteration 38 and RU iteration 33 for the user's as-is publication request. Fresh-build parity passes, but strict fidelity is still not established: both visual means are below 90, RU P3 density is just outside tolerance, and full geometry/typography/text audits remain open. No critical visual mismatch, clipping, or overlap was observed; EN P6's box passes measured tolerance.
 
 ## Next session
 
-Start with `STATUS.md` and `QUALITY_CRITERIA.md`. Fix EN P1 first, then remeasure the full geometry/typography/text gates, rebuild both PDFs, and update the quality record. Do not mark the strict fidelity objective complete until every gate passes.
+Start with `STATUS.md` and `QUALITY_CRITERIA.md`. Complete the remaining full geometry, typography, and Russian text/order gates. Rebuild both PDFs after any changes and keep G006 open until all strict criteria pass.

@@ -68,24 +68,24 @@ When a problem keeps coming back, something keeps producing it. Systems thinking
 The first thing you notice about any problem is the moment it goes wrong. That moment is called an event. Because an event looks like a
 \CoverPairMid
 one-off, most people deal with it and move on.
-\vspace{0mm}
-\Sketch{\begin{scope}[xscale=1.22,yscale=1.4,yshift=-2.5mm]
-% A clear event tip sits above the waterline; the pattern is single-hatched, while the deeper structure is crosshatched.
-\begin{scope}[xshift=5.7mm]\clip (6,13)--(26,13)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--(0,0)--cycle;
-\foreach \x in {-15,-10,...,20}{\draw[brick] (\x,-7)--(\x+22,13);}
+\vspace{9mm}
+\Sketch{\begin{scope}[xscale=.84,yscale=1.4]
+% Event sits above the waterline; the pattern is single-hatched, while structure is crosshatched.
+\begin{scope}\clip (6,10)--(26,10)--(32,0)--(0,0)--cycle;
+\foreach \x in {-15,-10,...,35}{\draw[brick] (\x,-7)--(\x+22,10);}
 \end{scope}
-\begin{scope}[xshift=5.7mm]\clip (0,0)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--cycle;
-\foreach \x in {-10,-6,...,28}{\draw[brick] (\x,-7)--(\x+14,0);}
-\foreach \x in {-10,-6,...,28}{\draw[brick] (\x,-7)--(\x-14,0);}
+\begin{scope}\clip (0,0)--(32,0)--(24,-7)--(8,-7)--cycle;
+\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x+14,0);}
+\foreach \x in {-10,-6,...,40}{\draw[brick] (\x,-7)--(\x-14,0);}
 \end{scope}
-\draw[thick] (16,20)--(26,13)--(32,0)--(30,-3)--(24,-7)--(22,-10)--(12,-11)--(5,-8)--(2,-4)--(0,0)--(6,13)--cycle;
-\draw[thick] (6,13)--(26,13); \draw[thick,xshift=5.7mm] (0,0)--(32,0);
-\draw[thin] (-4,13)--(-1,13) (32,13)--(35,13) (-3,11)--(-1,11) (32,11)--(35,11);
+\draw[thick] (16,24)--(26,10)--(32,0)--(24,-7)--(8,-7)--(0,0)--(6,10)--cycle;
+\draw[thick] (6,10)--(26,10); \draw[thick] (0,0)--(32,0);
+\draw[thin] (-4,10)--(-1,10) (32,10)--(35,10) (-3,8)--(-1,8) (32,8)--(35,8);
 \draw[thin] (25,18)--(36,20);
 
 \node[anchor=west] at (37,19){Event};
-\begin{scope}[xshift=5.7mm]\node[fill=white,inner sep=1pt] at (16,5){Pattern};
-\node[fill=white,inner sep=1pt] at (16,-3.5){Structure};\end{scope}\end{scope}}
+\node[fill=white,inner sep=1pt] at (16,5){Pattern};
+\node[fill=white,inner sep=1pt] at (16,-3.5){Structure};\end{scope}}
 \vspace{0mm}
 Picture someone who runs out of money a few days before every payday. Running out once is an event. Running out every month is a pattern. Under the pattern there is a structure: the habits and arrangements that make the pattern happen. Here, the structure might be that all the money sits in one account and gets spent as it comes in. Most people put their effort into the event, where effort changes the least. The same effort
 \PairEnd
@@ -110,8 +110,8 @@ The connections between the parts, and the purpose of the whole, matter more tha
 \PairMid
 \Sec{03}{Stocks and Flows}
 A stock is an amount that builds up over time, like the water in a bath. A flow is the rate at which that amount goes up or down, like the tap filling the bath and the drain emptying it. The water level only rises while more comes in through the tap than goes out through the drain.
-\vspace{19.5mm}
-\Sketch{\begin{scope}[xscale=1.55,yscale=1.42]
+ \vspace{25.5mm}
+\Sketch{\begin{scope}[xscale=1.45,yscale=1.08]
 \draw[thick] (-1,10.4)--(30,10.4);
 \draw[thick] (0,10) .. controls (0.5,6) and (1.5,1) .. (4,0) .. controls (7,-1) and (10,-1) .. (14,-1) -- (15,-1) .. controls (20,-1) and (23,-1) .. (25,0) .. controls (27.5,1) and (28.5,6) .. (29,10);
 \draw[thick] (0,10)--(29,10);
@@ -174,12 +174,12 @@ A shower shows how. You turn the tap towards hot and nothing seems to happen, so
 \fontsize{11.4}{14.2}\selectfont
 needed time to travel through the pipe.
 Life is full of slower versions of this, where the delay lasts months instead of seconds. When nothing seems to happen at first, people either push much too hard or give up just before the result arrives.
-\par\vspace{0mm}\noindent\makebox[\linewidth][l]{\hspace{13.5mm}\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.33,yscale=1.8,xshift=33mm,yshift=0mm]\draw[->,line width=1.1pt] (3,2)--(31.5,2); \draw[->,line width=1.1pt] (3,2)--(3,15); \draw[line width=1.1pt] (2,2)--(7,2)--(7,15)--(33,15); \draw[dashed,thick] (1,2) .. controls (13,2) and (15,2) .. (19,3) .. controls (23,4) and (25,14) .. (30,15)--(34,15); \draw[dashed] (19,1)--(19,15); \draw[<->,brick,thick] (7,4)--(19,4);
+\par\vspace{9mm}\noindent\makebox[\linewidth][l]{\hspace{13.5mm}\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.33,yscale=1.8,xshift=33mm,yshift=0mm]\draw[->,line width=1.1pt] (3,2)--(31.5,2); \draw[->,line width=1.1pt] (3,2)--(3,15); \draw[line width=1.1pt] (2,2)--(7,2)--(7,15)--(33,15); \draw[dashed,thick] (1,2) .. controls (13,2) and (15,2) .. (19,3) .. controls (23,4) and (25,14) .. (30,15)--(34,15); \draw[dashed] (19,1)--(19,15); \draw[<->,brick,thick] (7,4)--(19,4);
 % In the source figure this label sits clearly above the raised tap level.
 \node at (12,17.5){Tap turned};
 \node at (13,6){Delay};
 \node at (28,5){Water warms};
-\node[right] at (27,3){Time};\end{scope}\end{tikzpicture}}\vspace{22mm}\vspace{3pt}
+\node[right] at (27,3){Time};\end{scope}\end{tikzpicture}}\vspace{13mm}\vspace{3pt}
 \Rule{After you make a change, give it time to work. At first, judge yourself only on whether you kept doing it, not on the result.}
 \vspace{0mm}\Sec{07}{Limits to Growth}
 Nothing grows forever. Growth always depends on something that is in limited supply, and when that runs short, growth slows down and then stops, however hard you push.
@@ -212,7 +212,7 @@ Picture a restaurant kitchen where every meal passes through five steps. Four of
 \Sec{09}{Leverage Points}
 In every system there are a few places where a small change produces a large result. These are called leverage points, and they are rarely where most of the effort goes. Effort usually goes where the problem is visible, while the leverage sits further back, at whatever is causing the problem.
 \vspace{0mm}\par\vspace{3pt}
-\noindent\makebox[\linewidth][c]{\raisebox{-47.5mm}[0pt][0pt]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.30,yscale=.96]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle; \begin{scope}\clip (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle;\foreach \x in {22,25,...,30}{\draw[brick] (\x,5)--(\x+4,9);}\end{scope}
+\noindent\makebox[\linewidth][c]{\raisebox{-21mm}[0pt][0pt]{\begin{tikzpicture}[x=1.4mm,y=1.7mm,every node/.style={font=\fontsize{8}{9}\selectfont}]\begin{scope}[xscale=1.19,yscale=.87]\draw[line width=2.2pt] (0,0)--(32,7); \draw[line width=1.6pt] (15,0)--(18,4)--(21,0); \draw[line width=1.6pt] (14,-2)--(24,-2); \draw[thick] (5,1.1)--(5,6); \draw[->,thick] (5,13)--(5,1.1); \draw[fill=brick!18,thick] (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle; \begin{scope}\clip (24,5.25)--(29,6.34)--(29,10.34)--(24,9.25)--cycle;\foreach \x in {22,25,...,30}{\draw[brick] (\x,5)--(\x+4,9);}\end{scope}
 \node at (27,15.7){Large result};
 \node at (7,11.85){Small push};\end{scope}\end{tikzpicture}}}\vspace{3pt}\vspace{45mm}
 Saving money is a good example. Deciding every evening to spend less takes effort every single day, and it often fails. Setting up one automatic transfer to a savings account on payday takes a few minutes, and after that it works every month without any further effort. That is what a good leverage point looks like: a change you make once that keeps working without you.
@@ -248,17 +248,17 @@ Picture someone who runs short of money at the end of the month and covers the g
 }
 \PairMid
 The warning sign is simple: you need the fix more often, or in bigger amounts, than you did before.
-\vspace{6mm}\par\vspace{1pt}\noindent\makebox[\linewidth][l]{\hspace{43pt}\begin{tikzpicture}[x=1.3mm,y=1.3mm,every node/.style={font=\fontsize{7}{8}\selectfont}]\begin{scope}[xscale=1.54,yscale=1.3,xshift=1mm,yshift=-1mm]\draw[->] (0,0)--(31,0); \draw[->] (0,0)--(0,17); \draw[thick] (1,2)--(5,2)--(5,5)--(8,2)--(11,2)--(11,8)--(14,2)--(17,2)--(17,11)--(20,2)--(23,2)--(23,14)--(26,2)--(30,2); \begin{scope}\clip (5,2)--(5,5)--(8,2)--cycle (11,2)--(11,8)--(14,2)--cycle (17,2)--(17,11)--(20,2)--cycle (23,2)--(23,14)--(26,2)--cycle;\foreach \x in {3,5,...,27}{\draw[brick] (\x,1)--(\x+5,9);}\end{scope} \draw[dashed,brick] (0,3)--(31,16);
+\vspace{6mm}\par\vspace{1pt}\noindent\makebox[\linewidth][l]{\hspace{35pt}\begin{tikzpicture}[x=1.3mm,y=1.3mm,every node/.style={font=\fontsize{7}{8}\selectfont}]\begin{scope}[xscale=1.38,yscale=1.3,xshift=1mm,yshift=-1mm]\draw[->,black,line width=.65pt] (0,0)--(31,0); \draw[->,black,line width=.65pt] (0,0)--(0,17); \draw[thick] (1,2)--(5,2)--(5,5)--(8,2)--(11,2)--(11,8)--(14,2)--(17,2)--(17,11)--(20,2)--(23,2)--(23,14)--(26,2)--(30,2); \begin{scope}\clip (5,2)--(5,5)--(8,2)--cycle (11,2)--(11,8)--(14,2)--cycle (17,2)--(17,11)--(20,2)--cycle (23,2)--(23,14)--(26,2)--cycle;\foreach \x in {3,5,...,27}{\draw[brick] (\x,1)--(\x+5,9);}\end{scope} \draw[dashed,black,line width=.55pt] (0,3)--(31,16);
 \node at (5.5,18){The gap grows};
 \node[right] at (23,0){Months};\end{scope}\end{tikzpicture}}\par\vspace{1pt}
 \Rule{Before you use a quick fix, ask whether it will make the problem worse later. If you need the same fix more and more often, the fix has become the problem.}
 \vspace{0mm}
 \Sec{13}{Slack}
 A system that runs at full capacity has no room to absorb a surprise. Spare capacity that you keep on purpose is called slack.
-\vspace{8.5mm}\SketchSmall{\begin{scope}[xscale=1.2,yscale=.75]\draw[thick] (0,0) rectangle +(10,25); \draw[thick] (16,0) rectangle +(10,25); \draw[thick] (16,9) rectangle +(10,16); \begin{scope}\clip (0,0) rectangle (10,25);\foreach \x in {-25,-22.5,...,15}{\draw[ink,line width=.25pt] (\x,0)--(\x+25,25);}\end{scope}\begin{scope}\clip (16,0) rectangle (26,25);\foreach \xa/\ya/\xb/\yb in {16/22.5/18.5/25,16/20/21/25,16/17.5/23.5/25,16/15/26/25,16/12.5/26/22.5,16/10/26/20,16/7.5/26/17.5,16/5/26/15,16/2.5/26/12.5,16/0/26/10,18.5/0/26/7.5,21/0/26/5,23.5/0/26/2.5}{\draw[ink,line width=.25pt] (\xa,\ya)--(\xb,\yb);}\end{scope}\begin{scope}\clip (16,9) rectangle (26,25);\foreach \xa/\ya/\xb/\yb in {16/14/26/24,16/11.5/26/21.5,16/9/26/19,18.5/9/26/16.5,21/9/26/14,23.5/9/26/11.5,16/20/26/10,16/22.5/26/12.5,16/25/26/15,18.5/25/26/17.5,21/25/26/20,23.5/25/26/22.5}{\draw[brick,line width=.3pt] (\xa,\ya)--(\xb,\yb);}\end{scope}\draw[dashed,brick,thick] (0,27) rectangle +(10,7);\begin{scope}\clip (0,27) rectangle (10,34);\foreach \x in {-5,-2.5,...,15}{\draw[brick] (\x,27)--(\x+7,34);\draw[brick] (\x,34)--(\x+7,27);}\end{scope}
-\node at (5,30){Surprise};
+\vspace{8.5mm}\SketchSmall{\begin{scope}[xscale=1.2,yscale=1.125,yshift=-4.2mm]\draw[thick] (0,0) rectangle +(10,25); \draw[thick] (16,0) rectangle +(10,25); \draw[thick] (16,9) rectangle +(10,16); \begin{scope}\clip (0,0) rectangle (10,25);\foreach \x in {-25,-22.5,...,15}{\draw[ink,line width=.25pt] (\x,0)--(\x+25,25);}\end{scope}\begin{scope}\clip (16,0) rectangle (26,25);\foreach \xa/\ya/\xb/\yb in {16/22.5/18.5/25,16/20/21/25,16/17.5/23.5/25,16/15/26/25,16/12.5/26/22.5,16/10/26/20,16/7.5/26/17.5,16/5/26/15,16/2.5/26/12.5,16/0/26/10,18.5/0/26/7.5,21/0/26/5,23.5/0/26/2.5}{\draw[ink,line width=.25pt] (\xa,\ya)--(\xb,\yb);}\end{scope}\begin{scope}\clip (16,9) rectangle (26,25);\foreach \xa/\ya/\xb/\yb in {16/14/26/24,16/11.5/26/21.5,16/9/26/19,18.5/9/26/16.5,21/9/26/14,23.5/9/26/11.5,16/20/26/10,16/22.5/26/12.5,16/25/26/15,18.5/25/26/17.5,21/25/26/20,23.5/25/26/22.5}{\draw[brick,line width=.3pt] (\xa,\ya)--(\xb,\yb);}\end{scope}\draw[dashed,brick,thick] (0,25) rectangle +(10,7);\begin{scope}\clip (0,25) rectangle (10,32);\foreach \x in {-5,-2.5,...,15}{\draw[brick] (\x,25)--(\x+7,32);\draw[brick] (\x,32)--(\x+7,25);}\end{scope}
+\node at (5,28.5){Surprise};
 \node at (5,-4){No slack};
-\node at (21,-4){Slack};\end{scope}}\vspace{1mm}
+\node at (21,-4){Slack};\end{scope}\pgfresetboundingbox\path[use as bounding box] (0,-3) rectangle (31.2,25.5); }\vspace{8mm}
 A schedule with every hour filled shows the problem. It works on a day when nothing goes wrong, but one late train throws off everything that comes after it. Slack looks like waste on a normal day, but it is what keeps things standing on a bad one. Savings and free time are both slack, and people cut
 \PairEnd
 
@@ -269,13 +269,13 @@ them first, because nothing breaks right away when they do.
 \Rule{Leave some of your money and some of your time unplanned on purpose, so one surprise does not knock everything over.}
 \Sec{14}{Worked Case: The Pay Rise That Changes Nothing}
 Tom earns \$3,000 a month and saves nothing. He gets a pay rise to \$3,600 and expects to save the extra \$600 every month. A year later, he still saves nothing.
-\vspace{25mm}\Sketch{\begin{scope}[xscale=1.33,yscale=1.08]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,21); \draw[thick] (2,5)--(14,5)--(14,16)--(32,16); \draw[dashed,brick,thick] (2,5) .. controls (9,5) and (12,5) .. (14,6) .. controls (21,8) and (26,14) .. (32,16);
+\vspace{32.2mm}\Sketch{\begin{scope}[xscale=1.33,yscale=.93]\draw[->] (0,0)--(35,0); \draw[->] (0,0)--(0,21); \draw[thick] (2,5)--(14,5)--(14,16)--(32,16); \draw[dashed,brick,thick] (2,5) .. controls (9,5) and (12,5) .. (14,6) .. controls (21,8) and (26,14) .. (32,16);
 \node[xshift=14mm,yshift=22mm,font=\itshape] at (8,8){Income};
 \node[xshift=-1mm] at (-3,16){\$3,600};
 \node[xshift=10mm,yshift=-21mm,font=\itshape] at (24,19){Spending};
 \node[xshift=-1mm,yshift=4mm] at (-3,5){\$3,000};
 \node[xshift=5mm,yshift=0mm,font=\itshape] at (7,-4){Pay rise};
-\node[xshift=3mm,yshift=0mm,font=\itshape] at (27,-4){A year later};\end{scope}}\vspace{-6mm}
+\node[xshift=3mm,yshift=0mm,font=\itshape] at (27,-4){A year later};\end{scope}}\vspace{-3.2mm}
 Looking at it as a system makes the reason clear. The event is an empty bank account at the end of the month. The pattern is that his account is empty every month, whatever he earns. The structure underneath is a balancing loop: his spending slowly rises until it matches his income. Each new expense seemed affordable at the time he chose it, so the extra \$600 was spent before he noticed it was gone.
 }
 \PairMid
@@ -325,8 +325,8 @@ Most systems have too many connections to keep in your head at once. Drawing one
 \vspace{5mm}\par\vspace{2pt}
 \noindent{\fontsize{18}{22}\selectfont\color{brick}\itshape\mdseries 17\quad}{{\fontsize{18}{22}\selectfont\mdseries\addfontfeatures{LetterSpace=1.8}\textsc{Four Places to Push,\\[6pt]From Weakest to\\[6pt]Strongest}}}\par\vspace{2pt}\vspace{1.7mm}
 Not every change to a system is worth the same. These four kinds of change are listed from the weakest to the strongest.
-\vspace{5.9mm}
-\Sketch{\begin{scope}[xscale=1.38,yscale=1.10]\fill[brick!18] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \begin{scope}\clip (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \foreach \xa/\ya/\xb/\yb in {0/14/2/16,0/12/4/16,0/10/6/16,0/8/8/16,0/6/10/16,0/4/12/16,0/2/14/16,0/0/16/16,2/0/18/16,4/0/20/16,6/0/22/16,8/0/24/16,10/0/26/16,12/0/28/16,14/0/28/14,16/0/28/12,18/0/28/10,20/0/28/8,22/0/28/6,24/0/28/4,26/0/28/2}{\draw[brick] (\xa,\ya)--(\xb,\yb);}\end{scope} \draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16);
+\vspace{8.6mm}
+\Sketch{\begin{scope}[xshift=5.3mm,xscale=1.32,yscale=.94]\fill[brick!18] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \begin{scope}\clip (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16)--(28,0)--cycle; \foreach \xa/\ya/\xb/\yb in {0/14/2/16,0/12/4/16,0/10/6/16,0/8/8/16,0/6/10/16,0/4/12/16,0/2/14/16,0/0/16/16,2/0/18/16,4/0/20/16,6/0/22/16,8/0/24/16,10/0/26/16,12/0/28/16,14/0/28/14,16/0/28/12,18/0/28/10,20/0/28/8,22/0/28/6,24/0/28/4,26/0/28/2}{\draw[brick] (\xa,\ya)--(\xb,\yb);}\end{scope} \draw[thick] (0,0)--(0,4)--(7,4)--(7,8)--(14,8)--(14,12)--(21,12)--(21,16)--(28,16);
 \node[anchor=west] at (23,14){The aim};
 \node[anchor=west] at (16,10){Rules};
 \node[anchor=west] at (9,6){Habits};
